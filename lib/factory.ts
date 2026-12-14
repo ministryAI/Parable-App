@@ -60,6 +60,8 @@ export const newPart = (p: Partial<Record<keyof Part, unknown>> = {}): Part => (
   resources: Array.isArray(p.resources) ? p.resources.map((l) => newLink(l ?? {})) : [],
   inclusionTips: str(p.inclusionTips),
   leaderNotes: str(p.leaderNotes),
+  verse: str(p.verse),
+  focus: str(p.focus),
 });
 
 // Best guess from the title; the leader can change it on the section.

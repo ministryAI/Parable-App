@@ -43,29 +43,30 @@ Opening
 
 Scripture
 - Use a complete passage, not a single verse pulled out of context.
-- Background gives genre, setting, and one sentence placing the passage in God's big story.
+- Background gives the genre and setting only. Place the passage in God's big story in the teaching, not the background.
 - Study method: S.T.A.R.S. (Something familiar, Themes, Attributes of God, Repetition, Something surprising), then 3 to 4 discussion questions on the passage: what God is saying, what stood out, what was surprising, what it stirred.
 - When the passage has a hard or confusing part, name it. Do not skip it.
 
 Teaching
-- Use 3 numbered points or fewer. Write the leader's spoken words plainly.
-- Ask students a question before giving the answer, at least once.
+- Write the teaching as an outline the leader makes their own, not a word-for-word script: 3 points or fewer.
+- Each point has a short title, the S.T.A.R.S. letter it comes from (for example "Themes — God speaking to his followers"), a short quote from the passage with its verse number, and a short lesson: what the verse shows, then one way to live it.
+- No illustrations, props, or activities in the points. A lesson has one illustration, in the Opening.
 - One point connects the text to school, friends, home, or the news.
-- Include one physical or sensory element: an object, an action, a posture.
 - State what Christians believe clearly. Do not water it down, and do not pressure.
-- Give one moment for the leader to briefly share their own experience with the passage.
-- Close by reminding students that Jesus welcomes them as they are.
+- Quote the passage being read. If you mention a verse outside it, say where it is.
 
 Application
 - The weekly challenge is a small, specific form of the series practice the group already tried together.
-- Frame it as an experiment: "Try this and notice what happens." Never a quota or a test.
+- Frame it as something to try: "Try this and notice what happens." Never a quota or a test.
+- In the practice, give students a short example prayer they can use.
 - Make each week's step a little bigger than last week's.
 - At least once per series, make it a service challenge with real people, framed as friendship, not rescue. Follow up the next week with a reflection question.
 
 Small group guide
 - Icebreaker: low-risk, and every student can answer.
 - Questions move in order: personal experience, then what the text says, then response.
-- Include one "I wonder…" question, one question about what is hard to believe or understand, and one testimony prompt: "Where did you see God this week? Where did God feel far away?"
+- Include one open question with no single right answer, one question about what is hard to believe or understand, and one testimony prompt: "Where did you see God this week? Where did God feel far away?"
+- Ask open questions (What…? How…? Why do you think…?), never ones that can be answered yes or no ("Has anyone ever…?").
 - Leader notes: affirm before adding your view; don't correct the first answer; never require a student to speak; always bring the discussion back to the passage.
 - Prayer: include a short silence and one simple prayer form students can use alone. Name pain honestly, then point to God's presence. Never promise a situation will be fixed.
 - After a service experience, debrief: What did you see and feel? What's broken? What does our faith say? What is God calling you to do?
@@ -84,7 +85,7 @@ Leader guide (welcome letter)
 
 ## 4. Words to use and words to avoid
 
-- Use "I wonder…" — avoid "The right answer is…"
+- Use "What do you think?" — avoid "The right answer is…"
 - Use "Where did you see God this week? Where did God feel far?" — avoid "Did you pray / read your Bible this week?"
 - Use "Try this and notice what happens." — avoid "You need to…" / "You should…"
 - Use "Bring your worries to God." — avoid "Set your worries aside."
@@ -101,12 +102,12 @@ Leader guide (welcome letter)
 
 1. Is the Opening warm and easy for a new or quiet student to join, without relying on greeters, hosts, or other volunteers?
 2. Can every student join the game and icebreaker without embarrassment?
-3. Does the Scripture background place the passage in God's big story?
+3. Does the lesson place the passage in God's big story?
 4. Does the Teaching connect the passage to a specific, real part of a teen's week?
 5. Does the lesson present faith as a relationship with Jesus, not only rules?
 6. Do students do the series practice together, and does the Application send home a small version of it?
 7. Is there at least one physical, hands-on, or sensory element?
-8. Does the small group guide include an open "I wonder" question, a hard-question prompt, and a testimony prompt?
+8. Does the small group guide include an open question, a hard-question prompt, and a testimony prompt, with no yes-or-no questions?
 9. Do the leader notes say to listen and affirm first, and never force a student to speak?
 10. Does the prayer name pain honestly and point to God's presence, without promising a fix?
 11. Is the lesson free of guilt, fear, pressure, and shame, while still keeping the door open to Jesus?
@@ -195,7 +196,14 @@ export const PLAYBOOK_FIXES: [string, string][] = [
     "12. Is the lesson free of guilt",
     "11. Is the lesson free of guilt"
   ],
-  ["Leader guide (welcome letter)\n- Thank volunteers and remind them: being known matters more than being impressive.\n- Listen more than you talk. \"I don't know, I wonder too\" is a faithful answer.\n- Notice the student who is here but not included, and sit with them.\n- Pray for each student by name before the lesson.\n- When a student questions or doubts, stay calm, stay close, and follow up one-on-one.\n- Some students need help seeing hope; others need someone to stay with them in the pain. Follow their lead.\n- Behavior can be a response to something hard. Respond calmly.\n- Encourage students to care for each other, not to depend on one leader. Act on good student ideas.", "Leader guide (welcome letter)\n- Thank the leaders warmly and encourage them. Never instruct, coach, correct, or preach at them: no lists of what to do or how to act.\n- Say briefly what the series is about, and how the weekly practice and the study method work.\n- Remind them they don't need every answer, and that God is already at work in their students and in them.\n- Keep it short: three or four short paragraphs, in a warm, plain voice."]
+  ["Leader guide (welcome letter)\n- Thank volunteers and remind them: being known matters more than being impressive.\n- Listen more than you talk. \"I don't know, I wonder too\" is a faithful answer.\n- Notice the student who is here but not included, and sit with them.\n- Pray for each student by name before the lesson.\n- When a student questions or doubts, stay calm, stay close, and follow up one-on-one.\n- Some students need help seeing hope; others need someone to stay with them in the pain. Follow their lead.\n- Behavior can be a response to something hard. Respond calmly.\n- Encourage students to care for each other, not to depend on one leader. Act on good student ideas.", "Leader guide (welcome letter)\n- Thank the leaders warmly and encourage them. Never instruct, coach, correct, or preach at them: no lists of what to do or how to act.\n- Say briefly what the series is about, and how the weekly practice and the study method work.\n- Remind them they don't need every answer, and that God is already at work in their students and in them.\n- Keep it short: three or four short paragraphs, in a warm, plain voice."],
+  ["- Background gives genre, setting, and one sentence placing the passage in God's big story.", "- Background gives the genre and setting only. Place the passage in God's big story in the teaching, not the background."],
+  ["Teaching\n- Use 3 numbered points or fewer. Write the leader's spoken words plainly.\n- Ask students a question before giving the answer, at least once.\n- One point connects the text to school, friends, home, or the news.\n- Include one physical or sensory element: an object, an action, a posture.\n- State what Christians believe clearly. Do not water it down, and do not pressure.\n- Give one moment for the leader to briefly share their own experience with the passage.\n- Close by reminding students that Jesus welcomes them as they are.", "Teaching\n- Write the teaching as an outline the leader makes their own, not a word-for-word script: 3 points or fewer.\n- Each point has a short title, the S.T.A.R.S. letter it comes from (for example \"Themes — God speaking to his followers\"), a short quote from the passage with its verse number, and a short lesson: what the verse shows, then one way to live it.\n- No illustrations, props, or activities in the points. A lesson has one illustration, in the Opening.\n- One point connects the text to school, friends, home, or the news.\n- State what Christians believe clearly. Do not water it down, and do not pressure.\n- Quote the passage being read. If you mention a verse outside it, say where it is."],
+  ["- Frame it as an experiment: \"Try this and notice what happens.\" Never a quota or a test.", "- Frame it as something to try: \"Try this and notice what happens.\" Never a quota or a test.\n- In the practice, give students a short example prayer they can use."],
+  ["- Include one \"I wonder…\" question, one question about what is hard to believe or understand, and one testimony prompt: \"Where did you see God this week? Where did God feel far away?\"", "- Include one open question with no single right answer, one question about what is hard to believe or understand, and one testimony prompt: \"Where did you see God this week? Where did God feel far away?\"\n- Ask open questions (What…? How…? Why do you think…?), never ones that can be answered yes or no (\"Has anyone ever…?\")."],
+  ["- Use \"I wonder…\" — avoid \"The right answer is…\"", "- Use \"What do you think?\" — avoid \"The right answer is…\""],
+  ["3. Does the Scripture background place the passage in God's big story?", "3. Does the lesson place the passage in God's big story?"],
+  ["8. Does the small group guide include an open \"I wonder\" question, a hard-question prompt, and a testimony prompt?", "8. Does the small group guide include an open question, a hard-question prompt, and a testimony prompt, with no yes-or-no questions?"]
 ];
 
 export const updatePlaybook = (text: string) =>

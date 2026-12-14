@@ -43,6 +43,9 @@ export interface Part {
   resources: LinkItem[];
   inclusionTips: string;
   leaderNotes: string;
+  // Teaching points: the verse the point rests on, and the S.T.A.R.S. letter it comes from ("Themes — God speaking to his followers").
+  verse: string;
+  focus: string;
 }
 
 // Who a section is for: the whole room, small group leaders, or neither (arrival, games, announcements).

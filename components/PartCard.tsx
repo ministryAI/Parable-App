@@ -26,7 +26,7 @@ const TABS: { id: Tab; label: string }[] = [
 ];
 
 const TEXT_PLACEHOLDER: Record<TextField, string> = {
-  script: 'What the leader says, word for word. Use [brackets] for actions.',
+  script: 'What the leader says, word for word. Use [brackets] for actions, and a line of ___ for space to write.',
   instructions: 'Setup, how to lead it, and how to wrap up.',
   inclusionTips: 'How to adapt this part so every kid can take part.',
   leaderNotes: 'Prep notes for leaders. These print in the leader guide.',
@@ -142,6 +142,19 @@ export const PartCard: React.FC<PartCardProps> = ({ service, section, part, star
               <input id={`min-${part.id}`} type="number" min={0} className={inputClass} value={part.minutes} onChange={(e) => set('minutes', Math.max(0, Number(e.target.value) || 0))} />
             </div>
           </div>
+
+          {/^point\b/i.test(part.title) && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <Label htmlFor={`focus-${part.id}`}>S.T.A.R.S. focus</Label>
+                <input id={`focus-${part.id}`} className={inputClass} value={part.focus} placeholder="Themes — God speaking to his followers" onChange={(e) => set('focus', e.target.value)} />
+              </div>
+              <div>
+                <Label htmlFor={`verse-${part.id}`}>Verse</Label>
+                <input id={`verse-${part.id}`} className={inputClass} value={part.verse} placeholder={'\u201cNow an angel of the Lord said to Philip\u201d (v. 26)'} onChange={(e) => set('verse', e.target.value)} />
+              </div>
+            </div>
+          )}
 
           <div role="tablist" className="flex gap-1 overflow-x-auto border-b border-gray-200 -mx-1 px-1">
             {TABS.map((t) => (

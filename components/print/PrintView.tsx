@@ -40,6 +40,7 @@ const PageStyle: React.FC<{ footer: string; series?: Series }> = ({ footer, seri
       @bottom-right { content: counter(page); font: 700 8pt 'Inter Variable', sans-serif; color: #64748B; }
     }
     @page cover { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+    @page handout { margin: 0.6in 0.65in 0.7in; @bottom-left { content: none; } @bottom-right { content: none; } }
   `}</style>
 );
 
@@ -713,7 +714,7 @@ const SmallGroupPage: React.FC<{ service: Service; series?: Series }> = ({ servi
       {g.activities.map((a) => <PartBlock key={a.id} service={service} part={a} />)}
       {g.notes && (
         <div className="pr-sg-notes">
-          <p className="pr-sg-kicker">Leading well</p>
+          <p className="pr-sg-kicker">Reminders</p>
           <Blocks text={g.notes} />
         </div>
       )}
@@ -729,7 +730,7 @@ const FamilyPage: React.FC<{ service: Service; series?: Series }> = ({ service, 
   if (!keys.length) return null;
   const verse = service.keyVerse || series?.memoryVerse;
   return (
-    <section className="pr-family pr-page">
+    <section className="pr-family pr-handout pr-page">
       <header className="pr-family-head">
         <p className="pr-eyebrow">{series ? `${series.title} · Week ${service.week}` : service.audience} · For families</p>
         <h1>Everyday moments</h1>
@@ -737,6 +738,7 @@ const FamilyPage: React.FC<{ service: Service; series?: Series }> = ({ service, 
       </header>
       {(service.bigIdea || verse) && (
         <div className="pr-family-strip">
+          {service.bigIdea && <p className="pr-label pr-family-label">Main idea</p>}
           {service.bigIdea && <p className="pr-serif">{service.bigIdea}</p>}
           {verse && <p className="pr-family-verse pr-serif">{verse}</p>}
         </div>
@@ -818,6 +820,11 @@ const Blocks: React.FC<{ text: string; serif?: boolean }> = ({ text, serif }) =>
     list = [];
   };
   chunks.forEach((c) => {
+    if (/^_{3,}$/.test(c.trim())) {
+      flush();
+      out.push(<div key={out.length} className="pr-write" aria-hidden="true"><i /><i /><i /></div>);
+      return;
+    }
     if (BULLET.test(c)) list.push(c.replace(BULLET, '').trim());
     else {
       flush();
@@ -830,13 +837,13 @@ const Blocks: React.FC<{ text: string; serif?: boolean }> = ({ text, serif }) =>
 
 // Scripture set like a reading: verse numbers become superscripts.
 const Reading: React.FC<{ text: string }> = ({ text }) => (
-  <div className={`pr-reading pr-serif ${text.length > 1100 ? 'cols' : ''}`}>
+  <div className="pr-reading pr-serif">
     {paragraphs(text).map((para, i) => {
       const cue = para.match(/^\[([^\]]+)\]$/);
       if (cue) return <p key={i} className="pr-reading-cue">{cue[1]}</p>;
       return (
         <p key={i}>
-          {para.split(/(?:^|(?<=[\s.,;:!?"'”’—]))(\d{1,3})(?=\s+[A-Z“"‘'(])/).map((seg, j) => (j % 2 ? <sup key={j}>{seg}</sup> : seg))}
+          {para.split(/(?:^|(?<=[\s.,;:!?"'”’—]))(\d{1,3})(?=\s+[A-Za-z“"‘'(])/).map((seg, j) => (j % 2 ? <sup key={j}>{seg}</sup> : seg))}
         </p>
       );
     })}
@@ -905,7 +912,7 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
   const point = part.title.match(POINT);
   const readingRef = isReading ? part.title.replace(/^read(ing)?\s*[:–—-]?\s*/i, '') : '';
   const kind = part.optional ? 'Going deeper · optional'
-    : point ? `Point ${point[1]}${time ? ` · ${time}` : ''} · ${part.minutes} min`
+    : point ? `Point ${point[1]}`
     : isReading ? 'Scripture reading'
     : part.type === 'script' || part.type === 'other' ? '' : label;
   const head = (
@@ -925,6 +932,12 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
     </div>
   );
   const rows = [
+    point && (part.focus.trim() || part.verse.trim()) && (
+      <div key="point" className="pr-pt">
+        {part.focus.trim() && <p className="pr-pt-focus">{part.focus}</p>}
+        {part.verse.trim() && <p className="pr-pt-verse pr-serif">{part.verse}</p>}
+      </div>
+    ),
     supplies.length > 0 && (
       <M key="need" label="Need">
         <ul className="pr-need">{supplies.map((s) => <li key={s.id}><b>{fmtQty(supplyTotal(s, service))}</b> {s.name}</li>)}</ul>
@@ -943,7 +956,7 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
       ) : isReading ? (
         <M key="say" label="Read"><Reading text={part.script} /></M>
       ) : (
-        <M key="say" label="Say"><Blocks text={part.script} serif /></M>
+        <M key="say" label={point ? 'Lesson' : 'Say'}><Blocks text={part.script} serif /></M>
       )
     ),
     (studyQuestions || (isReading && !noStudy)) && <M key="stars" label="Study"><Stars questions={studyQuestions} /></M>,
