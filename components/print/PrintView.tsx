@@ -40,6 +40,7 @@ const PageStyle: React.FC<{ footer: string; series?: Series }> = ({ footer, seri
       @bottom-right { content: counter(page); font: 700 8pt 'Inter Variable', sans-serif; color: #64748B; }
     }
     @page cover { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+    @page handout { margin: 0.6in 0.65in 0.7in; @bottom-left { content: none; } @bottom-right { content: none; } }
   `}</style>
 );
 
@@ -454,8 +455,48 @@ const FullWeek: React.FC<{ service: Service; series?: Series; divider?: boolean 
     <Lesson service={service} series={series} />
     <SmallGroupPage service={service} series={series} />
     <FamilyPage service={service} series={series} />
+    {series?.practiceCard && service.week === 1 && <PracticeCards series={series} />}
   </>
 );
+
+// The series' wallet card: two sheets of ten business-size cards, fronts then backs, cut apart by the leader.
+const PracticeCards: React.FC<{ series: Series }> = ({ series }) => {
+  const card = series.practiceCard!;
+  const front = (i: number) => (
+    <div key={i} className="pr-pc">
+      <div className="pr-pc-spine" />
+      <div className="pr-pc-in">
+        <div className="pr-pc-top"><span className="pr-pc-title">{series.title}</span>{card.label && <span className="pr-pc-kick">{card.label}</span>}</div>
+        <ol className="pr-pc-lines">
+          {Array.from({ length: card.lines }, (_, n) => <li key={n}><span>{n + 1}</span><i /></li>)}
+        </ol>
+        {card.footer && <p className="pr-pc-foot">{card.footer}</p>}
+      </div>
+    </div>
+  );
+  const back = (i: number) => (
+    <div key={i} className="pr-pc back">
+      <div className="pr-pc-spine" />
+      <div className="pr-pc-in">
+        <ul className="pr-pc-back">{card.back.map((line, n) => <li key={n}><b>{line.charAt(0)}</b>{line.slice(1)}</li>)}</ul>
+        {card.writeIn && <div className="pr-pc-write"><span>{card.writeIn}</span><i /></div>}
+      </div>
+    </div>
+  );
+  const ten = Array.from({ length: 10 }, (_, i) => i);
+  return (
+    <>
+      <section className="pr-cards">
+        <p className="pr-cards-label">{series.title} cards · fronts · cut along the gray lines</p>
+        <div className="pr-cards-grid">{ten.map(front)}</div>
+      </section>
+      <section className="pr-cards">
+        <p className="pr-cards-label">{series.title} cards · backs · print on the back of the fronts</p>
+        <div className="pr-cards-grid">{ten.map(back)}</div>
+      </section>
+    </>
+  );
+};
 
 const PageHead: React.FC<{ service: Service; series?: Series; kicker: string; title: string; right?: React.ReactNode }> = ({ service, series, kicker, title, right }) => (
   <header className="pr-head pr-head-split">
@@ -496,6 +537,8 @@ const Lesson: React.FC<{ service: Service; series?: Series }> = ({ service, seri
 const SessionPlan: React.FC<{ service: Service; series?: Series }> = ({ service, series }) => {
   const { activities, challenge } = engagement(service);
   const supplies = aggregateSupplies(service);
+  // Some amounts grow with the class (one per student, one per group): say what they're based on.
+  const scales = service.sections.some((sec) => visibleParts(sec).some((p) => p.supplies.some((x) => x.name.trim() && x.per !== 'total')));
   const all = service.sections.filter((s) => !s.hidden).flatMap(visibleParts);
   const media = all.flatMap((p) => p.media.filter((l) => l.url));
   const objectives = listItems(service.objectives);
@@ -506,7 +549,7 @@ const SessionPlan: React.FC<{ service: Service; series?: Series }> = ({ service,
     supplies.length ? `Gather ${supplies.length} supply item${supplies.length === 1 ? '' : 's'}` : '',
     media.length ? `Queue ${media.length} song${media.length === 1 ? '' : 's'} / video${media.length === 1 ? '' : 's'}` : '',
     notReady ? `Finish ${notReady} part${notReady === 1 ? '' : 's'} that still need content` : '',
-    `Brief your ${service.groupCount} small group leader${service.groupCount === 1 ? '' : 's'}`,
+    'Brief your small group leaders',
   ].filter(Boolean);
   return (
     <section className="pr-plan pr-page">
@@ -528,10 +571,13 @@ const SessionPlan: React.FC<{ service: Service; series?: Series }> = ({ service,
           )}
           <Row icon={Package} label="What you will need">
             {supplies.length === 0 && media.length === 0 ? <p className="pr-row-lead">No supplies listed yet.</p> : (
-              <ul className="pr-checklist">
-                {supplies.map((l) => <li key={l.key}><span className="pr-box" /><span>{l.name}</span><span className="qty">{fmtQty(l.total)}</span></li>)}
-                {media.map((m) => <li key={m.id}><span className="pr-box" /><span>{m.label || 'Media'} <em className="pr-dim">(on screen)</em></span><span /></li>)}
-              </ul>
+              <>
+                {scales && <p className="pr-row-lead">How many to bring for a group of {service.classSize}:</p>}
+                <ul className="pr-checklist">
+                  {supplies.map((l) => <li key={l.key}><span className="pr-box" /><span className="qty">{fmtQty(l.total)}</span><span>{l.name}</span></li>)}
+                  {media.map((m) => <li key={m.id}><span className="pr-box" /><span /><span>{m.label || 'Media'} <em className="pr-dim">(on screen)</em></span></li>)}
+                </ul>
+              </>
             )}
           </Row>
         </div>
@@ -668,7 +714,7 @@ const SmallGroupPage: React.FC<{ service: Service; series?: Series }> = ({ servi
       {g.activities.map((a) => <PartBlock key={a.id} service={service} part={a} />)}
       {g.notes && (
         <div className="pr-sg-notes">
-          <p className="pr-sg-kicker">Leading well</p>
+          <p className="pr-sg-kicker">Reminders</p>
           <Blocks text={g.notes} />
         </div>
       )}
@@ -684,7 +730,7 @@ const FamilyPage: React.FC<{ service: Service; series?: Series }> = ({ service, 
   if (!keys.length) return null;
   const verse = service.keyVerse || series?.memoryVerse;
   return (
-    <section className="pr-family pr-page">
+    <section className="pr-family pr-handout pr-page">
       <header className="pr-family-head">
         <p className="pr-eyebrow">{series ? `${series.title} · Week ${service.week}` : service.audience} · For families</p>
         <h1>Everyday moments</h1>
@@ -692,6 +738,7 @@ const FamilyPage: React.FC<{ service: Service; series?: Series }> = ({ service, 
       </header>
       {(service.bigIdea || verse) && (
         <div className="pr-family-strip">
+          {service.bigIdea && <p className="pr-label pr-family-label">Main idea</p>}
           {service.bigIdea && <p className="pr-serif">{service.bigIdea}</p>}
           {verse && <p className="pr-family-verse pr-serif">{verse}</p>}
         </div>
@@ -749,8 +796,11 @@ const SectionBlock: React.FC<{ service: Service; section: Section; schedule: Rec
 // "The setup: Pair students…" → a bold lead-in, the way printed curricula set them.
 const LEAD = /^([A-Z][^:.?!"“]{1,38}):\s+/;
 const Rich: React.FC<{ text: string }> = ({ text }) => {
-  const m = text.match(LEAD);
-  const body = m ? text.slice(m[0].length) : text;
+  // A short label ("The setup: Pair students…") becomes a bold lead-in; a whole sentence before a colon stays as written.
+  const found = text.match(LEAD);
+  const m = found && found[1].trim().split(/\s+/).length <= 4 ? found : null;
+  const rest = m ? text.slice(m[0].length) : text;
+  const body = m ? rest.charAt(0).toUpperCase() + rest.slice(1) : rest;
   return (
     <>
       {m && <b className="pr-lead">{m[1]}. </b>}
@@ -770,6 +820,11 @@ const Blocks: React.FC<{ text: string; serif?: boolean }> = ({ text, serif }) =>
     list = [];
   };
   chunks.forEach((c) => {
+    if (/^_{3,}$/.test(c.trim())) {
+      flush();
+      out.push(<div key={out.length} className="pr-write" aria-hidden="true"><i /><i /><i /></div>);
+      return;
+    }
     if (BULLET.test(c)) list.push(c.replace(BULLET, '').trim());
     else {
       flush();
@@ -782,13 +837,13 @@ const Blocks: React.FC<{ text: string; serif?: boolean }> = ({ text, serif }) =>
 
 // Scripture set like a reading: verse numbers become superscripts.
 const Reading: React.FC<{ text: string }> = ({ text }) => (
-  <div className={`pr-reading pr-serif ${text.length > 1100 ? 'cols' : ''}`}>
+  <div className="pr-reading pr-serif">
     {paragraphs(text).map((para, i) => {
       const cue = para.match(/^\[([^\]]+)\]$/);
       if (cue) return <p key={i} className="pr-reading-cue">{cue[1]}</p>;
       return (
         <p key={i}>
-          {para.split(/(?:^|(?<=[\s.,;:!?"'”’—]))(\d{1,3})(?=\s+[A-Z“"‘'(])/).map((seg, j) => (j % 2 ? <sup key={j}>{seg}</sup> : seg))}
+          {para.split(/(?:^|(?<=[\s.,;:!?"'”’—]))(\d{1,3})(?=\s+[A-Za-z“"‘'(])/).map((seg, j) => (j % 2 ? <sup key={j}>{seg}</sup> : seg))}
         </p>
       );
     })}
@@ -857,7 +912,7 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
   const point = part.title.match(POINT);
   const readingRef = isReading ? part.title.replace(/^read(ing)?\s*[:–—-]?\s*/i, '') : '';
   const kind = part.optional ? 'Going deeper · optional'
-    : point ? `Point ${point[1]}${time ? ` · ${time}` : ''} · ${part.minutes} min`
+    : point ? `Point ${point[1]}`
     : isReading ? 'Scripture reading'
     : part.type === 'script' || part.type === 'other' ? '' : label;
   const head = (
@@ -877,6 +932,12 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
     </div>
   );
   const rows = [
+    point && (part.focus.trim() || part.verse.trim()) && (
+      <div key="point" className="pr-pt">
+        {part.focus.trim() && <p className="pr-pt-focus">{part.focus}</p>}
+        {part.verse.trim() && <p className="pr-pt-verse pr-serif">{part.verse}</p>}
+      </div>
+    ),
     supplies.length > 0 && (
       <M key="need" label="Need">
         <ul className="pr-need">{supplies.map((s) => <li key={s.id}><b>{fmtQty(supplyTotal(s, service))}</b> {s.name}</li>)}</ul>
@@ -895,7 +956,7 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
       ) : isReading ? (
         <M key="say" label="Read"><Reading text={part.script} /></M>
       ) : (
-        <M key="say" label="Say"><Blocks text={part.script} serif /></M>
+        <M key="say" label={point ? 'Lesson' : 'Say'}><Blocks text={part.script} serif /></M>
       )
     ),
     (studyQuestions || (isReading && !noStudy)) && <M key="stars" label="Study"><Stars questions={studyQuestions} /></M>,
@@ -961,7 +1022,18 @@ const TakeHome: React.FC<{ service: Service; series?: Series }> = ({ service, se
   );
 };
 
-const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n).replace(/\s+\S*$/, '')}…` : s);
+// Shortened for a summary box: whole sentences up to the limit, never cut off mid-sentence.
+const clip = (s: string, n: number) => {
+  const text = s.replace(/\s+/g, ' ').trim();
+  if (text.length <= n) return text;
+  const sentences = text.match(/[^.!?]+[.!?]+["”’)]*\s*/g) ?? [text];
+  let out = '';
+  for (const sentence of sentences) {
+    if (out && (out + sentence).length > n) break;
+    out += sentence;
+  }
+  return out.trim();
+};
 
 // ---------- Compact documents ----------
 
@@ -1011,8 +1083,8 @@ const SupplyList: React.FC<{ service: Service; series?: Series }> = ({ service, 
       {aggregateSupplies(service).map((l) => (
         <li key={l.key}>
           <span className="pr-box" />
-          <span>{l.name}<span className="src">{l.sources.join(', ')}</span></span>
           <span className="qty">{fmtQty(l.total)}</span>
+          <span>{l.name}<span className="src">{l.sources.join(', ')}</span></span>
         </li>
       ))}
     </ul>

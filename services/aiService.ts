@@ -14,6 +14,7 @@ interface ChatMessage {
 const VOICE = [
   'No cheesy lines. Write the way a thoughtful leader actually talks to this age group, plainly and specifically.',
   'Never use stock ministry or youth-group phrases: "God can handle it", "every bit of it", "God\'s got this", "on fire for God", "let go and let God", "God-sized", "a God thing", "Jesus is the reason", "doing life together", "unpack", "heart check".',
+  'Write the lesson only, for a small church with one leader: never add greeters, hosts, door or newcomer routines, check-in systems, volunteer or student roles prepared ahead, tech, or event logistics.',
   'No puns, no forced excitement ("How awesome is that?!"), no exclamation-mark hype, no slogans. Say the true thing once, in ordinary words.',
 ].join(' ');
 
@@ -399,7 +400,7 @@ export const draftObjectives = (settings: AISettings, service: ServiceWithSeries
   chatText(settings, [
     describeService(service),
     '',
-    `Write 3–5 learning objectives for this session, each starting with a verb and describing what ${service.audience} will know or do by the end.`,
+    `Write 3–5 learning objectives for this session for ${service.audience}. Keep them humble, starting with words like "Learn that…", "Discover…" or "Practice…", and never claim what students will master or do.`,
     service.objectives && `The current objectives are:\n${service.objectives}\n\nRevise or improve them.`,
     instruction && `Additional direction: ${instruction}`,
     'Return one objective per line, with no numbering or bullets.',
@@ -489,7 +490,7 @@ interface WeekDetail {
   illustration?: { title?: string; script?: string; supplies?: unknown[] };
   transition?: string;
   background?: string;
-  teachingPoints?: { point?: string; script?: string }[];
+  teachingPoints?: { point?: string; script?: string; lesson?: string; verse?: string; focus?: string }[];
   teaching?: string;
   challenge?: { title?: string; script?: string } | string;
   icebreaker?: string;
@@ -507,7 +508,7 @@ export const draftSeries = async (
   const outline = await chatJson<{ title?: string; description?: string; bigIdea?: string; memoryVerse?: string; leaderGuide?: string; weeks?: WeekOutline[] }>(settings, [
     `Outline a ${params.weeks}-week ministry series about "${params.topic}" for ${params.audience}.`,
     'Fit the topic into the larger story of the Bible.',
-    `Respond as {"title":"series title","description":"2-sentence series overview","bigIdea":"the one idea that ties the series together","memoryVerse":"verse text (reference)","leaderGuide":"a warm 120-word welcome letter to volunteer leaders explaining the series goal and how to lead it","weeks":[{"title":"...","scripture":"reference","bigIdea":"one sentence"}]} with exactly ${params.weeks} weeks.`,
+    `Respond as {"title":"series title","description":"2-sentence series overview","bigIdea":"the one idea that ties the series together","memoryVerse":"verse text (reference)","leaderGuide":"a warm welcome letter of about 120 words that thanks and encourages the leaders and briefly says what the series is about, without instructing or coaching them","weeks":[{"title":"...","scripture":"reference","bigIdea":"one sentence"}]} with exactly ${params.weeks} weeks.`,
   ].join('\n'));
   const series = newSeries({
     title: params.title || outline.title || params.topic,
@@ -530,13 +531,13 @@ export const draftSeries = async (
       `Series: "${seriesTitle}" for ${params.audience}. Week ${i + 1}: "${week.title}". Scripture: ${week.scripture}. Big idea: ${week.bigIdea}.`,
       'Write the full lesson a volunteer leader can read and use directly.',
       `For the family moments: ${familyGuide(params.audience)}`,
-      'Respond as {"objectives":["3 short objectives, each starting with a verb"],"welcome":"2-3 sentence welcome that introduces today\'s topic","illustration":{"title":"short name","script":"120-180 word opening story, object lesson, or game setup the leader says, with [directions] in brackets","supplies":[{"name":"...","qty":1,"per":"total|person|group"}]},"transition":"1-2 sentences that bridge from the illustration to the scripture","background":"2-4 sentences of historical or literary context for the passage","teachingPoints":[{"point":"short headline","script":"100-150 words the leader says"}] (exactly 3),"challenge":{"title":"short name","script":"a specific practice for this week, 2-4 sentences"},"icebreaker":"one fun small group opening question tied to the theme","discussionQuestions":["5 questions moving from observation to interpretation to application"],"prayerFocus":"one sentence on what the small group should pray for","family":{"morning":"a truth a parent can say to start the day","onTheGo":"something to talk about or do in the car","meal":"a question to ask at dinner","bedtime":"a short prayer to pray together"}}',
+      'Respond as {"objectives":["3 short, humble objectives such as Learn that…, Discover…, Practice…; never claim what students will master"],"welcome":"2-3 sentence welcome that introduces today\'s topic","illustration":{"title":"short name","script":"120-180 word opening story, object lesson, or game setup the leader says, with [directions] in brackets","supplies":[{"name":"...","qty":1,"per":"total|person|group"}]},"transition":"1-2 sentences that bridge from the illustration to the scripture","background":"2-4 sentences of historical or literary context for the passage","teachingPoints":[{"point":"short headline","focus":"the S.T.A.R.S. letter it comes from and a few words, e.g. Themes — God speaking to his followers","verse":"a short quote from the passage, with the verse number, e.g. \u201cNow an angel of the Lord said to Philip\u201d (v. 26)","lesson":"50-90 words: what the verse shows, then one way to live it. An outline the leader puts in their own words, not a script; no illustrations, props, or activities"}] (exactly 3),"challenge":{"title":"short name","script":"a specific practice for this week, 2-4 sentences"},"icebreaker":"one fun small group opening question tied to the theme","discussionQuestions":["5 questions moving from observation to interpretation to application"],"prayerFocus":"one sentence on what the small group should pray for","family":{"morning":"a truth a parent can say to start the day","onTheGo":"something to talk about or do in the car","meal":"a question to ask at dinner","bedtime":"a short prayer to pray together"}}',
       FORMAT_RULES,
     ].join('\n'));
     const questions = (d.discussionQuestions ?? []).map((q, n) => `${n + 1}. ${q}`).join('\n');
     const challenge = typeof d.challenge === 'string' ? { title: '', script: d.challenge } : d.challenge ?? {};
     const points = d.teachingPoints?.length
-      ? d.teachingPoints.map((t, n) => newPart({ title: `Point ${n + 1}: ${t.point ?? ''}`, type: 'script', minutes: 6, script: t.script }))
+      ? d.teachingPoints.map((t, n) => newPart({ title: `Point ${n + 1}: ${t.point ?? ''}`, type: 'script', minutes: 5, script: t.lesson ?? t.script, verse: t.verse, focus: t.focus }))
       : [newPart({ title: week.title || 'Teaching', type: 'script', minutes: 18, script: d.teaching })];
     services.push(newService({
       title: week.title || `Week ${i + 1}`,

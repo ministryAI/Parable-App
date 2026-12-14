@@ -109,9 +109,9 @@
 
 /* ---------- Week opener ---------- */
 .pr-checklist { list-style: none; margin: 0; padding: 0; }
-.pr-checklist li { display: grid; grid-template-columns: 10pt 1fr auto; gap: 7pt; align-items: baseline; padding: 3pt 0; border-bottom: 0.5pt dotted var(--rule); font-size: 9pt; break-inside: avoid; }
+.pr-checklist li { display: grid; grid-template-columns: 10pt 18pt 1fr; gap: 7pt; align-items: baseline; padding: 3pt 0; border-bottom: 0.5pt dotted var(--rule); font-size: 9pt; break-inside: avoid; }
 .pr-box { width: 8pt; height: 8pt; border: 1pt solid var(--ink); border-radius: calc(2pt * var(--r)); display: inline-block; transform: translateY(1pt); }
-.pr-checklist .qty { font-weight: 700; font-variant-numeric: tabular-nums; }
+.pr-checklist .qty { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; color: var(--c); }
 .pr-more { font-size: 8pt; color: var(--muted); margin-top: 5pt !important; }
 .pr-prep { list-style: none; margin: 0 0 18pt; padding: 0; }
 .pr-prep li { display: grid; grid-template-columns: 10pt 1fr; gap: 7pt; padding: 3pt 0; font-size: 9pt; break-inside: avoid; }
@@ -517,3 +517,41 @@
 .pr-stars-qs li { font-size: var(--fs-body, 10pt); line-height: 1.45; }
 .pr-stars-qs li + li { margin-top: 7pt; }
 .pr-stars-qs li::marker { color: var(--c); font-weight: 700; }
+
+/* ---------- Practice cards: two sheets of ten 3.5 × 2 in cards, fronts then backs ---------- */
+.pr-cards { page: cover; break-before: page; break-after: page; width: 8.5in; height: 11in; padding: 0.32in 0.75in 0; overflow: hidden; }
+.pr-preview > .pr-cards { padding: 0.32in 0.75in 0; min-height: 11in; }
+.pr-cards-label { margin: 0 0 0.12in !important; text-align: center; font: 600 7.5pt var(--f-ui); letter-spacing: 0.14em; text-transform: uppercase; color: #8A8A85; }
+.pr-cards-grid { display: grid; grid-template-columns: 3.5in 3.5in; grid-auto-rows: 2in; outline: 0.6pt solid #C9C9C4; }
+.pr-pc { position: relative; overflow: hidden; outline: 0.6pt solid #C9C9C4; background: white; color: var(--ink); }
+.pr-pc-spine { position: absolute; left: 0; top: 0; bottom: 0; width: 0.16in; background: var(--c-raw); }
+.pr-pc.back .pr-pc-spine { left: auto; right: 0; }
+.pr-pc-in { position: absolute; inset: 0.16in 0.2in 0.14in 0.34in; display: flex; flex-direction: column; }
+.pr-pc.back .pr-pc-in { inset: 0.16in 0.34in 0.14in 0.2in; }
+.pr-pc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6pt; border-bottom: 2.2pt solid var(--ink); padding-bottom: 2pt; }
+.pr-pc-title { font: 700 19pt/1 var(--f-poster, var(--f-display)); letter-spacing: 0.01em; white-space: nowrap; }
+.pr-pc-kick { font: 700 6.5pt var(--f-ui); letter-spacing: 0.14em; text-transform: uppercase; color: var(--c); white-space: nowrap; }
+.pr-pc-lines { list-style: none; margin: 0.1in 0 0; padding: 0; flex: 1; display: flex; flex-direction: column; justify-content: space-around; }
+.pr-pc-lines li { display: flex; align-items: flex-end; gap: 6pt; }
+.pr-pc-lines span { font: 700 11pt/1 var(--f-poster, var(--f-display)); color: var(--c); width: 9pt; }
+.pr-pc-lines i { flex: 1; border-bottom: 0.8pt solid var(--ink); height: 14pt; }
+.pr-pc-foot { margin: 4pt 0 0 !important; font: 500 6.5pt var(--f-ui); color: var(--muted); }
+.pr-pc-back { list-style: none; margin: 0; padding: 0; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.pr-pc-back li { font: 600 11.5pt/1 var(--f-poster, var(--f-display)); text-transform: uppercase; letter-spacing: 0.02em; }
+.pr-pc-back b { color: var(--c); font-weight: 700; }
+.pr-pc-write { margin-top: 7pt; display: flex; align-items: flex-end; gap: 6pt; }
+.pr-pc-write span { font: 700 6pt var(--f-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.pr-pc-write i { flex: 1; border-bottom: 0.8pt solid var(--ink); height: 11pt; }
+
+/* ---------- Teaching points as an outline: the S.T.A.R.S. focus, the verse, then the lesson ---------- */
+.pr-pt { padding-left: var(--gut, 0.78in); margin: 0 0 8pt; }
+.pr-pt-focus { font: 700 var(--fs-label, 7.5pt)/1.3 var(--f-label, var(--f-ui)); letter-spacing: 0.12em; text-transform: uppercase; color: var(--c); margin: 0 0 5pt !important; }
+.pr-pt-verse { font-style: italic; font-size: var(--fs-lead, 12.5pt); line-height: 1.4; color: var(--ink); }
+
+/* ---------- Space for the leader to write ---------- */
+.pr-write { margin: 4pt 0 8pt; }
+.pr-write i { display: block; height: 17pt; border-bottom: 0.75pt solid var(--faint); }
+
+/* ---------- Family page: its own handout, no leader-guide footer ---------- */
+.pr-handout { page: handout; }
+.pr-family-strip .pr-family-label { color: var(--c) !important; margin-bottom: 4pt !important; }

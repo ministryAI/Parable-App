@@ -10,11 +10,24 @@
       "startDate": "2026-10-04",
       "bigIdea": "God uses the unlikely to accomplish the impossible, and He invites us to join in.",
       "memoryVerse": "I will bless you\u2026 and you will be a blessing. (Genesis 12:2)",
-      "leaderGuide": "Thank you for leading B.L.E.S.S. Over five weeks, students learn five everyday practices for joining what God is already doing: Begin with prayer, Listen with care, Eat together, Serve with love, and Share the story. It all starts with God's promise to Abraham: \"I will bless you\u2026 and you will be a blessing.\"\n\nOne practice runs through every week. In week 1, each student writes three names on a BLESS card, and every week the group prays for those names together, adding one step at a time. Each week also studies the passage the same way, with the S.T.A.R.S. method: Something familiar, Themes, Attributes of God, Repetition, Something surprising.\n\nBeing known matters more than being impressive. Pray for each student by name before you arrive. Listen more than you talk; \"I don't know, I wonder too\" is a faithful answer. Notice the student who is here but not included, and sit with them. When a student questions or doubts, stay calm, stay close, and follow up one-on-one. Some students need help seeing hope; others need someone to stay with them in the pain. Behavior can be a response to something hard, so respond calmly.",
+      "leaderGuide": "Thank you for leading B.L.E.S.S. The time you give, the way you prepare, and the way you show up for these students matter more than you know.\n\nOver five weeks, students learn five everyday practices for joining what God is already doing: Begin with prayer, Listen with care, Eat together, Serve with love, and Share the story. It all starts with God's promise to Abraham: \"I will bless you\u2026 and you will be a blessing.\"\n\nOne practice runs through every week. In week 1, each student writes three names on a BLESS card, and every week the group prays for those names together, adding one step at a time. Each week also studies the passage the same way, with the S.T.A.R.S. method: Something familiar, Themes, Attributes of God, Repetition, Something surprising.\n\nYou don't need every answer to lead this well. God is already at work in these students, and in you. Thank you for saying yes.",
       "createdAt": 1790726400000,
       "updatedAt": 1791158400000,
       "runs": [],
-      "printRun": ""
+      "printRun": "",
+      "practiceCard": {
+        "label": "My three names",
+        "lines": 3,
+        "footer": "Pray for each name once a day.",
+        "back": [
+          "Begin with prayer",
+          "Listen with care",
+          "Eat together",
+          "Serve with love",
+          "Share the story"
+        ],
+        "writeIn": "Someone I'll serve alongside"
+      }
     }
   ],
   "services": [
@@ -39,8 +52,8 @@
       "title": "Begin With Prayer",
       "scripture": "Colossians 1:3\u201312",
       "keyVerse": "For this reason, since the day we heard about you, we have not stopped praying for you. (Colossians 1:9)",
-      "bigIdea": "Before we try to reach people, we pray for them, and prayer is an ongoing conversation with a God who already loves them.",
-      "objectives": "Name the people God has placed in their life using FRANCS\nChoose three people and pray for them together\nDescribe prayer as an ongoing conversation with God, not a one-time wish list",
+      "bigIdea": "Before we try to reach people, we pray for them. Prayer is an ongoing conversation with a God who already loves them.",
+      "objectives": "Learn to notice the people God has placed in their life, using FRANCS\nPray together for three of those people\nLearn that prayer is an ongoing conversation with God, not a one-time wish list",
       "sections": [
         {
           "id": "bless-s-6",
@@ -52,8 +65,8 @@
               "title": "Welcome",
               "type": "script",
               "minutes": 4,
-              "instructions": "Same rhythm every week:\n\n\u2022 At the door: greet every student by name. If you don't know a name yet, ask, and use it tonight.\n\u2022 Newcomers: introduce each new student to a host student (chosen ahead of time) who sits with them, introduces them to their small group leader, and walks with them to group.\n\u2022 Check-in: everyone answers one quick question with a word or a thumbs up, sideways, or down. Anyone can pass.",
-              "script": "Welcome in! If this is your first time here, we're really glad you came. [Point out the host students.] These friends will hang out with you tonight so you're not on your own.\n\nTonight we start a new series called B.L.E.S.S. Five weeks, five simple ways to join what God is already doing in the people around you.\n\nYou don't have to leave anything at the door tonight. Bring your worries, your questions, your good news, all of it. God can handle every bit of it.\n\nQuick check-in: What's your phone battery at right now? [Students can hold up fingers: 1 for almost dead, 5 for full.] [Take a few answers. Anyone can pass.]"
+              "instructions": "",
+              "script": "Welcome in! Tonight we start a new series called B.L.E.S.S. Five weeks, five simple ways to join what God is already doing in the people around you.\n\nQuick check-in: What's your phone battery at right now? [Students can hold up fingers: 1 for almost dead, 5 for full.] [Take a few answers. Anyone can pass.]"
             },
             {
               "id": "bless-p-4",
@@ -63,7 +76,7 @@
               "supplies": [
                 {
                   "id": "bless-x-2",
-                  "name": "Your phone, or a slide of a dead-battery icon",
+                  "name": "Your phone",
                   "qty": 1,
                   "per": "total"
                 },
@@ -74,8 +87,8 @@
                   "per": "total"
                 }
               ],
-              "instructions": "Hold up your phone (or show the dead-battery icon). Have a short, real story ready about your phone dying at the worst time.",
-              "script": "What's the worst possible moment for your phone to die? [Take answers: the middle of a game, when you need a ride, right before you send the text.]\n\n[Share your story in a minute or less.]\n\n[Hold up the charger.] When a phone dies, people will ask total strangers for a charger. We know a phone without power is just a very expensive rock.\n\nFollowing Jesus can work the same way. We try to be kind, to invite people, to be a light, and we wonder why we feel drained. Tonight is about the power source."
+              "instructions": "Hold up your phone. Have a short, real story ready about your phone dying at the worst time.",
+              "script": "What's the worst possible moment for your phone to die? [Take answers: the middle of a game, when you need a ride, right before you send the text.]\n\n[Share your story in a minute or less.]\n\n___\n\n[Hold up the charger.] When a phone dies, people will ask total strangers for a charger. We know a phone without power is just a very expensive rock.\n\nFollowing Jesus can work the same way. We try to be kind, to invite people, to be a light, and we wonder why we feel drained. Tonight is about the power source."
             },
             {
               "id": "bless-p-5",
@@ -96,15 +109,15 @@
               "title": "Background",
               "type": "script",
               "minutes": 3,
-              "script": "Colossians is a letter. Paul wrote it from prison to a young church in Colossae, a small town in what is now Turkey. Paul had never even been there.\n\nThe church started because one ordinary guy named Epaphras heard about Jesus, went home, and told his friends. Later in the letter Paul says Epaphras is \"always wrestling in prayer\" for them (4:12).\n\nIn God's big story, God made people to be close to him and to each other. Sin broke that. Jesus came to put it back together, and this same letter says God is reconciling \"all things\" to himself through Jesus (1:20). Prayer is one way we join that work while we wait for everything to be made new."
+              "script": "Colossians is a letter. Paul wrote it from prison to a young church in Colossae, a small town in what is now Turkey. Paul had never even been there.\n\nThe church started because one ordinary guy named Epaphras heard about Jesus, went home, and told his friends. Later in the letter Paul says Epaphras is \"always wrestling in prayer\" for them (4:12)."
             },
             {
               "id": "bless-p-8",
               "title": "Read: Colossians 1:3\u201312",
               "type": "bible-verse",
               "minutes": 3,
-              "instructions": "Have your student reader read Colossians 1:3\u201312 aloud from a Bible or a Bible app. Everyone else can follow along on a phone or a printed copy.",
-              "leaderNotes": "Student role: by midweek, ask a student to read the passage and send it to them so they can practice. Thank them by name afterward."
+              "instructions": "Read Colossians 1:3\u201312 aloud, or ask a student who wants to read. Everyone else can follow along in a Bible or on a phone.",
+              "leaderNotes": ""
             },
             {
               "id": "bless-p-9",
@@ -126,35 +139,30 @@
               "title": "Point 1: Prayer is a conversation, not a one-time wish list",
               "type": "script",
               "minutes": 5,
-              "script": "[Ask first:] Has anyone ever prayed about something once and then completely forgot about it? [Take a few answers. Laugh with them; everybody has.]\n\nLook at the repetition: \"We always thank God\u2026 when we pray\" (v. 3). \"We have not stopped praying for you\" (v. 9). \"We continually ask\" (v. 9).\n\nPrayer isn't a vending machine where you put in a request and wait for the snack to drop. It's more like a group chat that stays open all day. You keep coming back to it because you're in a relationship with the person on the other end.\n\nThat's what Christians believe prayer is: talking with Jesus, who already loves you and already loves the people you're praying for even more than you do."
+              "script": "Paul says it again and again: \u201cWe always thank God\u2026 when we pray\u201d (v. 3), \u201cWe have not stopped praying for you\u201d (v. 9), \u201cWe continually ask\u201d (v. 9). For Paul, prayer isn't a one-time request. It's an ongoing conversation with a God who already loves the people he's praying for.\n\nWe can pray the same way. We don't pray once and move on; we keep coming back, because prayer is a relationship with Jesus.",
+              "focus": "Repetition \u2014 prayer that keeps going",
+              "verse": "\u201cWe have not stopped praying for you\u201d (v. 9)",
+              "supplies": []
             },
             {
               "id": "bless-p-14",
               "title": "Point 2: Prayer asks for growth, not just gifts",
               "type": "script",
               "minutes": 5,
-              "supplies": [
-                {
-                  "id": "bless-x-12",
-                  "name": "A small potted plant or seedling",
-                  "qty": 1,
-                  "per": "total"
-                },
-                {
-                  "id": "bless-x-13",
-                  "name": "A gift card",
-                  "qty": 1,
-                  "per": "total"
-                }
-              ],
-              "script": "[Hold up the gift card in one hand and the plant in the other.] If someone offered you one of these, which would you take? [Most will pick the gift card.]\n\nPaul doesn't pray for the Colossians to get stuff. He prays they'd be \"bearing fruit\u2026 growing in the knowledge of God\" (v. 10). The gospel itself is \"bearing fruit and growing throughout the whole world\" (v. 6).\n\nA gift card is fun for a day. A plant keeps growing. When we pray for our friends, we're not just asking God to fix their week. We're asking God to grow something real in them: peace, hope, and knowing Jesus."
+              "supplies": [],
+              "script": "Paul doesn't pray for the Colossians to have an easier life or more stuff. He prays that they would grow: in knowing God, in wisdom, and in strength to keep going. The good news itself is \u201cbearing fruit and growing throughout the whole world\u201d (v. 6).\n\nWhen we pray for our friends, we can ask for more than a better week. We can ask God to grow something real in them: peace, hope, and knowing Jesus.",
+              "focus": "Something surprising \u2014 what Paul asks for",
+              "verse": "\u201cBearing fruit\u2026 growing in the knowledge of God\u201d (v. 10)"
             },
             {
               "id": "bless-p-15",
-              "title": "Point 3: Prayer is for everyone, and it gets to be honest",
+              "title": "Point 3: Prayer is for everyone",
               "type": "script",
               "minutes": 5,
-              "script": "Paul talks about love for \"all\" God's people and asks for \"all wisdom\" and \"all power.\" God can use anyone, from anywhere, to bless anyone.\n\nBut let's be honest about the hard part. Maybe you've prayed for someone for a long time and nothing seems to change. Remember Epaphras was \"wrestling\" in prayer. Wrestling is hard work. Sometimes prayer feels like that, and that's not a sign you're doing it wrong. People in the Bible felt that too.\n\n[Leader: in a minute or less, share about someone you prayed for over a long time, what it was like, and what you noticed God doing, even if the story isn't finished.]\n\nYou don't need to have it together to pray. Jesus welcomes you exactly as you are tonight, with whatever words you have, or none at all."
+              "script": "Paul keeps using the word \u201call\u201d: love for all God's people, all wisdom, all power. Prayer isn't only for leaders or for people who have it together. God hears every prayer, from anyone, for anyone.\n\nYou don't need fancy words to pray. Start with a name and one sentence. Jesus welcomes you as you are, with whatever words you have.",
+              "focus": "Themes \u2014 all, not just some",
+              "verse": "\u201cThe love you have for all God's people\u201d (v. 4)",
+              "supplies": []
             }
           ]
         },
@@ -183,35 +191,28 @@
                 },
                 {
                   "id": "bless-x-19",
-                  "name": "Index cards for BLESS cards",
+                  "name": "Printed BLESS cards (the card sheets after this week's family page)",
                   "qty": 1,
                   "per": "person"
                 }
               ],
-              "instructions": "FRANCS helps students notice the people God has placed around them. Give everyone paper and a pen. Read each category and give a moment to write names:\n\n\u2022 Friends: Who do you choose to spend time with?\n\u2022 Relatives: Who is in your family, near or far?\n\u2022 Acquaintances: Who do you cross paths with regularly?\n\u2022 Neighbors: Who lives near you?\n\u2022 Classmates: Who do you see in class, at lunch, on the bus, or at practice?\n\u2022 Strangers: Who do you pass often but have never really met?\n\nThen hand out an index card to each student. This is their BLESS card. Ask them to choose three names from their map and write them on the card. Suggest they keep it in a phone case, wallet, or planner. They'll use it every week."
+              "instructions": "FRANCS helps students notice the people God has placed around them. Give everyone paper and a pen. Read each category aloud and give students a moment to write names:\n\n\u2022 Friends: Who do you choose to spend time with?\n\u2022 Relatives: Who is in your family, near or far?\n\u2022 Acquaintances: Who do you cross paths with regularly?\n\u2022 Neighbors: Who lives near you?\n\u2022 Classmates: Who do you see in class, at lunch, on the bus, or at practice?\n\u2022 Strangers: Who do you pass often but have never really met?\n\nThen hand out a BLESS card to each student (printed from the card sheets after this week's family page, or an index card). Ask them to choose three names from their map and write them on the card. Suggest they keep it in a phone case, wallet, or planner. They'll use it every week."
             },
             {
               "id": "bless-p-22",
               "title": "Practice: The Three Names",
               "type": "prayer",
               "minutes": 3,
-              "supplies": [
-                {
-                  "id": "bless-x-21",
-                  "name": "BLESS cards from week 1 (spare index cards for anyone new)",
-                  "qty": 1,
-                  "per": "person"
-                }
-              ],
-              "instructions": "Same format every week. Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
-              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer.\n\nNow let's pray for them together for the first time. [Lead a one-sentence prayer: \"God, these are people you love. Help them know you, and help me love them well.\" Then 30 more seconds of silence.]"
+              "supplies": [],
+              "instructions": "Have students hold the BLESS card they just made. Keep the room quiet and unhurried.",
+              "script": "Hold your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cGod, (name) matters to you. Be close to them today.\u201d\n\nNow let's pray for them together for the first time. [Lead a one-sentence prayer: \"God, these are people you love. Help them know you, and help me love them well.\" Then 30 more seconds of silence.]"
             },
             {
               "id": "bless-p-23",
               "title": "Weekly Challenge: Pray for Your Three Names",
               "type": "script",
               "minutes": 2,
-              "script": "Here's an experiment for this week: pray for your three names once a day. Try this and notice what happens, in them and in you.\n\nIt can take ten seconds. Set a daily reminder on your phone, or pray when you see the card. Next week we'll talk about what you noticed."
+              "script": "Pray for your three names once a day, and notice what happens in them and in you.\n\nIt can take ten seconds. Set a daily reminder on your phone, or pray when you see the card. Bring your card back next week. We'll use it every week, and we'll talk about what you noticed."
             }
           ]
         },
@@ -233,15 +234,15 @@
               "title": "Discussion",
               "type": "discussion",
               "minutes": 12,
-              "script": "1. Has anyone ever told you they were praying for you? What was that like?\n2. In verses 9\u201312, what does Paul ask God for? I wonder why he prays for growth instead of an easy life.\n3. What makes prayer hard for you, or makes it hard to believe God is listening?\n4. Where did you see God this week? Where did God feel far away?\n5. Who are your three names? Share first names, why you chose them, or keep it private.",
-              "leaderNotes": "\u2022 Affirm before adding your view, don't correct the first answer, never require anyone to talk, and bring the group back to the passage.\n\u2022 If someone says prayer feels pointless, thank them for being honest, remember Epaphras \"wrestling,\" and follow up this week."
+              "script": "1. What would it mean to you if someone told you they were praying for you?\n2. In verses 9\u201312, what does Paul ask God for? Why do you think he prays for growth and not for an easy life?\n3. What makes prayer hard for you, or makes it hard to believe God is listening?\n4. Where did you see God this week? Where did God feel far away?\n5. Who are your three names? Share first names, why you chose them, or keep it private.",
+              "leaderNotes": "\u2022 Affirm before adding your view, don't correct the first answer, never require anyone to talk, and bring the group back to the passage.\n\u2022 If someone says prayer feels pointless, thank them for being honest, and follow up this week."
             },
             {
               "id": "bless-p-27",
               "title": "Prayer",
               "type": "prayer",
               "minutes": 5,
-              "script": "30 seconds of silence. Then teach a prayer students can use alone: hold your BLESS card and pray each name, \"God, show (name) how much you love them.\" Close by thanking God that he hears every prayer, even the ones that feel stuck."
+              "script": "Start with 30 seconds of silence. Then teach a prayer students can use alone: hold your BLESS card and pray each name, \"God, show (name) how much you love them.\" Close by thanking God that he hears every prayer, even the ones that feel stuck."
             }
           ]
         }
@@ -269,7 +270,7 @@
       "scripture": "Acts 8:26\u201338",
       "keyVerse": "Then Philip began with that very passage of Scripture and told him the good news about Jesus. (Acts 8:35)",
       "bigIdea": "We listen to God and to people, notice where God is already working, and join Him.",
-      "objectives": "Notice and follow the Holy Spirit's nudges\nPractice listening to understand before trying to fix\nSee that Jesus goes looking for people who feel like outsiders",
+      "objectives": "Learn that God still speaks to his followers\nPractice listening to understand before trying to fix\nDiscover how Scripture points to Jesus",
       "sections": [
         {
           "id": "bless-s-35",
@@ -281,8 +282,8 @@
               "title": "Welcome",
               "type": "script",
               "minutes": 4,
-              "instructions": "Same rhythm every week:\n\n\u2022 At the door: greet every student by name. If you don't know a name yet, ask, and use it tonight.\n\u2022 Newcomers: introduce each new student to a host student (chosen ahead of time) who sits with them, introduces them to their small group leader, and walks with them to group.\n\u2022 Check-in: everyone answers one quick question with a word or a thumbs up, sideways, or down. Anyone can pass.",
-              "script": "Welcome in! If this is your first time here, we're really glad you came. [Point out the host students.] These friends will hang out with you tonight so you're not on your own.\n\nYou don't have to leave anything at the door tonight. Bring your worries, your questions, your good news, all of it. God can handle every bit of it.\n\nQuick check-in: One word for your week so far. [Take a few answers. Anyone can pass.]"
+              "instructions": "",
+              "script": "Welcome in!\n\nQuick check-in: One word for your week so far. [Take a few answers. Anyone can pass.]"
             },
             {
               "id": "bless-p-33",
@@ -310,7 +311,7 @@
                 }
               ],
               "instructions": "The setup: Pair students up and have them sit back-to-back. Give Student A a blank sheet and a pen. Give Student B a card with an abstract shape on it (or a simple picture, like a house with a chimney and a tree). Groups of three are fine for anyone without a partner.\n\nThe activity: Student B describes the picture without naming it. Student A draws but can't speak, only listen. 60 seconds. Then switch roles with a new card, and this time Student A may ask questions.\n\nCompare the drawings with the cards. Expect laughter. Celebrate the worst drawing as loudly as the best.",
-              "leaderNotes": "Student role: ask a student ahead of time to help you demo the game up front."
+              "leaderNotes": ""
             },
             {
               "id": "bless-p-34",
@@ -331,15 +332,15 @@
               "title": "Background",
               "type": "script",
               "minutes": 3,
-              "script": "Acts is a history book written by Luke, the same person who wrote the Gospel of Luke. Luke tells about Jesus; Acts tells what the Holy Spirit did through Jesus's followers after he rose and returned to the Father.\n\nJesus had said the good news would go \"to the ends of the earth\" (Acts 1:8). To people in Jerusalem, Ethiopia was the ends of the earth.\n\nIn God's big story, God promised Abraham long ago that \"all peoples on earth\" would be blessed through his family (Genesis 12:3). Tonight we watch that promise reach one man on a desert road."
+              "script": "Acts is a history book written by Luke, the same person who wrote the Gospel of Luke. Acts tells what the Holy Spirit did through Jesus's followers.\n\nJesus had said the good news would go \"to the ends of the earth\" (Acts 1:8). To people in Jerusalem, Ethiopia was the ends of the earth."
             },
             {
               "id": "bless-p-37",
               "title": "Read: Acts 8:26\u201338",
               "type": "bible-verse",
               "minutes": 4,
-              "leaderNotes": "Student role: by midweek, ask a student to read the passage and send it to them to practice.",
-              "script": "Now an angel of the Lord said to Philip, \"Go south to the road\u2014the desert road\u2014that goes down from Jerusalem to Gaza.\" So he started out, and on his way he met an Ethiopian eunuch, an important official in charge of all the treasury of the Kandake (which means \"queen of the Ethiopians\"). This man had gone to Jerusalem to worship, and on his way home was sitting in his chariot reading the Book of Isaiah the prophet. The Spirit told Philip, \"Go to that chariot and stay near it.\"\n\nThen Philip ran up to the chariot and heard the man reading Isaiah the prophet. \"Do you understand what you are reading?\" Philip asked.\n\n\"How can I,\" he said, \"unless someone explains it to me?\" So he invited Philip to come up and sit with him.\n\nThis is the passage of Scripture the eunuch was reading: \"He was led like a sheep to the slaughter, and as a lamb before its shearer is silent, so he did not open his mouth. In his humiliation he was deprived of justice. Who can speak of his descendants? For his life was taken from the earth.\"\n\nThe eunuch asked Philip, \"Tell me, please, who is the prophet talking about, himself or someone else?\" Then Philip began with that very passage of Scripture and told him the good news about Jesus. As they traveled along the road, they came to some water and the eunuch said, \"Look, here is water. What can stand in the way of my being baptized?\" And he gave orders to stop the chariot. Then both Philip and the eunuch went down into the water and Philip baptized him."
+              "leaderNotes": "",
+              "script": "26 Now an angel of the Lord said to Philip, \"Go south to the road\u2014the desert road\u2014that goes down from Jerusalem to Gaza.\" 27 So he started out, and on his way he met an Ethiopian eunuch, an important official in charge of all the treasury of the Kandake (which means \"queen of the Ethiopians\"). This man had gone to Jerusalem to worship, 28 and on his way home was sitting in his chariot reading the Book of Isaiah the prophet. 29 The Spirit told Philip, \"Go to that chariot and stay near it.\"\n\n30 Then Philip ran up to the chariot and heard the man reading Isaiah the prophet. \"Do you understand what you are reading?\" Philip asked.\n\n31 \"How can I,\" he said, \"unless someone explains it to me?\" So he invited Philip to come up and sit with him.\n\n32 This is the passage of Scripture the eunuch was reading: \"He was led like a sheep to the slaughter, and as a lamb before its shearer is silent, so he did not open his mouth. 33 In his humiliation he was deprived of justice. Who can speak of his descendants? For his life was taken from the earth.\"\n\n34 The eunuch asked Philip, \"Tell me, please, who is the prophet talking about, himself or someone else?\" 35 Then Philip began with that very passage of Scripture and told him the good news about Jesus. 36 As they traveled along the road, they came to some water and the eunuch said, \"Look, here is water. What can stand in the way of my being baptized?\" 38 And he gave orders to stop the chariot. Then both Philip and the eunuch went down into the water and Philip baptized him."
             },
             {
               "id": "bless-p-38",
@@ -358,24 +359,33 @@
           "parts": [
             {
               "id": "bless-p-40",
-              "title": "Point 1: Philip listened to the Spirit",
+              "title": "Point 1: Philip listened to the Holy Spirit",
               "type": "script",
               "minutes": 5,
-              "script": "[Ask first:] Have you ever had a random thought to text someone, and it turned out they really needed it? [Take an answer or two.]\n\nPhilip got two nudges: \"Go south to the desert road\" (v. 26) and \"Go to that chariot and stay near it\" (v. 29). He didn't get the whole plan, just the next step. And he ran.\n\n[Leader: in a minute or less, share a time you sensed a nudge from God to talk to someone, and what happened, including if you ignored it.]\n\nWe miss a lot because we're busy or our earbuds are in, literally and spiritually. Here's an easy practice: when you sit down for lunch, ask, \"God, who do you want me to notice today?\""
+              "script": "In verses 26 and 29, Philip receives two specific prompts. First, an angel tells him to go to a \u201cdesert road.\u201d Later the Spirit tells him, \u201cGo to that chariot and stay near it.\u201d Philip doesn't ask questions; he simply obeys the next nudge.\n\nWe often miss opportunities because we're too busy, or we aren't listening for the Holy Spirit. This week, practice listening. At the start of each day, ask God for ears to hear and a heart that notices. Or, before each meal, ask God to open your ears to the Holy Spirit.",
+              "focus": "Themes \u2014 God speaking to his followers",
+              "verse": "\u201cNow an angel of the Lord said to Philip\u201d (v. 26)",
+              "supplies": []
             },
             {
               "id": "bless-p-41",
-              "title": "Point 2: Philip listened to the man before he talked",
+              "title": "Point 2: Philip listened to the Ethiopian man",
               "type": "script",
               "minutes": 5,
-              "script": "Philip's first words were a question: \"Do you understand what you are reading?\" He let the man lead.\n\nThink about how often someone says \"I'm fine\" in the group chat, and we move on. Listening with care means paying attention to what's under the words: Are they tired, stressed, lonely, excited about something?\n\n[Quick practice: turn to the person next to you. One person answers \"How was your week, really?\" for 45 seconds. The other may only nod or ask questions, no advice. Then switch. Anyone can say \"pass.\"]\n\nHow did that feel? Most of us rarely get listened to like that. When you listen first, you're treating someone the way Jesus treats you."
+              "script": "Sharing the good news about Jesus starts with learning to listen with care. When we listen with care, we listen for the other person's needs, questions, and situation.\n\nWhen you talk with the people on your FRANCS list, practice listening more than you speak. Ask more questions than you give answers. Listen for their spiritual thirst, their fears, their hopes, or their confusion before offering a solution.",
+              "focus": "Something surprising \u2014 reading Scripture",
+              "verse": "\u201cThen Philip ran up to the chariot and heard the man reading Isaiah the prophet\u201d (v. 30)",
+              "supplies": []
             },
             {
               "id": "bless-p-42",
-              "title": "Point 3: Jesus goes looking for outsiders",
+              "title": "Point 3: Philip listened to Scripture",
               "type": "script",
               "minutes": 5,
-              "script": "Here's something that's easy to miss. This man traveled hundreds of miles to worship God, and he couldn't fully get in. The law of that time kept eunuchs out of the inner courts of the temple (Deuteronomy 23:1). That's a hard part of this story, and it's okay to say it hurts to read.\n\nBut a few chapters after the passage he was reading, Isaiah promises that eunuchs who love God will have \"a name better than sons and daughters\" in God's house (Isaiah 56:4\u20135). Then Philip \"began with that very passage\u2026 and told him the good news about Jesus.\"\n\nJesus sent someone running down a desert road for one outsider. Christians believe that Jesus, the lamb in Isaiah's words, gave his life so that nobody would be left outside. The man's question, \"What can stand in the way?\", has an answer: on Jesus's side, nothing. Whatever you're carrying tonight, Jesus welcomes you."
+              "script": "We can't share what we don't know. Philip knew the Scriptures well enough to show the man how Isaiah's words pointed to Jesus.\n\nMake reading the Bible a regular rhythm, a way to listen to God and be changed by the grace and truth of the good news. God speaks in his Word, and he also speaks through it.",
+              "focus": "Something familiar \u2014 Scripture pointing to Jesus",
+              "verse": "\u201cThen Philip began with that very passage of Scripture and told him the good news about Jesus\u201d (v. 35)",
+              "supplies": []
             }
           ]
         },
@@ -392,20 +402,20 @@
               "supplies": [
                 {
                   "id": "bless-x-44",
-                  "name": "BLESS cards from week 1 (spare index cards for anyone new)",
+                  "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
                   "qty": 1,
                   "per": "person"
                 }
               ],
-              "instructions": "Same format every week. Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
-              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer.\n\nThis week we add a step. After you pray, stay quiet for 30 more seconds and ask, \"God, what do you want me to notice about them?\" [30 seconds of silence.]"
+              "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
+              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cGod, thank you for (name). Help them know you're near.\u201d\n\nThis week we add a step. After you pray, stay quiet for 30 more seconds and ask, \"God, what do you want me to notice about them?\" [30 seconds of silence.]"
             },
             {
               "id": "bless-p-46",
               "title": "Weekly Challenge: Ask and Listen",
               "type": "script",
               "minutes": 3,
-              "script": "Here's the experiment: keep praying for your three names every day. Then ask one of them a real question this week, and listen to the answer without trying to fix anything.\n\nSome questions to try: \"What's been the best part of your week?\" \"What are you looking forward to?\" \"What's been stressing you out?\"\n\nTry it and notice what happens. Next week, come ready to share one thing you heard."
+              "script": "Keep praying for your three names every day. Then ask one of them a real question this week, and listen to the answer without trying to fix anything.\n\nSome questions to try: \"What's been the best part of your week?\" \"What are you looking forward to?\" \"What's been stressing you out?\"\n\nTry it and notice what happens. Next week, bring your card and come ready to share one thing you heard."
             }
           ]
         },
@@ -427,7 +437,7 @@
               "title": "Discussion",
               "type": "discussion",
               "minutes": 12,
-              "script": "1. Last week we started praying for three names. What did you notice, in them or in you?\n2. Philip listened to the Spirit, to the man, and to Scripture. Which is easiest for you? Which is hardest?\n3. I wonder why Isaiah's words about a lamb opened the door for this man. What do you think?\n4. What's hard to believe about God speaking to people today?\n5. Where did you see God this week? Where did God feel far away?",
+              "script": "1. Last week we started praying for three names. What did you notice, in them or in you?\n2. Philip listened to the Spirit, to the man, and to Scripture. Which is easiest for you? Which is hardest?\n3. Why do you think Isaiah's words about a lamb opened the door for this man?\n4. What's hard to believe about God speaking to people today?\n5. Where did you see God this week? Where did God feel far away?",
               "leaderNotes": "\u2022 Affirm before adding your view, don't correct the first answer, never require anyone to talk, and bring the group back to the passage.\n\u2022 Question 1 follows up last week's challenge. Celebrate small things, and make it normal if nothing seemed to happen."
             },
             {
@@ -463,7 +473,7 @@
       "scripture": "Luke 5:27\u201332",
       "keyVerse": "It is not the healthy who need a doctor, but the sick. (Luke 5:31)",
       "bigIdea": "Jesus used meals to show people they belonged before they had it all together, and we get to do the same.",
-      "objectives": "See how powerful a real invitation can be\nNotice who is left out and move toward them\nPractice being fully present with the people around them",
+      "objectives": "Learn how much a real invitation can mean\nNotice who might be left out\nPractice being fully present with the people around them",
       "sections": [
         {
           "id": "bless-s-55",
@@ -475,8 +485,8 @@
               "title": "Welcome",
               "type": "script",
               "minutes": 4,
-              "instructions": "Same rhythm every week:\n\n\u2022 At the door: greet every student by name. If you don't know a name yet, ask, and use it tonight.\n\u2022 Newcomers: introduce each new student to a host student (chosen ahead of time) who sits with them, introduces them to their small group leader, and walks with them to group.\n\u2022 Check-in: everyone answers one quick question with a word or a thumbs up, sideways, or down. Anyone can pass.",
-              "script": "Welcome in! If this is your first time here, we're really glad you came. [Point out the host students.] These friends will hang out with you tonight so you're not on your own.\n\nYou don't have to leave anything at the door tonight. Bring your worries, your questions, your good news, all of it. God can handle every bit of it.\n\nQuick check-in: What did you eat for lunch today? [Thumbs up or down on how it was.] [Take a few answers. Anyone can pass.]"
+              "instructions": "",
+              "script": "Welcome in!\n\nQuick check-in: What did you eat for lunch today? [Thumbs up or down on how it was.] [Take a few answers. Anyone can pass.]"
             },
             {
               "id": "bless-p-53",
@@ -484,7 +494,7 @@
               "type": "game",
               "minutes": 8,
               "instructions": "The goal: find common ground through quick food choices. No supplies needed. Students who would rather not move can point instead.\n\nThe activity: Make one side of the room Option A and the other Option B. Call out a pairing; students move to their side. Once they land, they have 30 seconds to find someone on their side, ideally someone they don't know well, and answer the follow-up question. Anyone can pass.\n\n1. Tacos or Pizza? What's your favorite food from when you were little?\n2. Sweet or Salty? What's your go-to movie-night snack?\n3. Homemade or Fast Food? If you had to cook one meal for your friends, what would it be?\n4. Pancakes or Waffles? What's a food everyone likes but you don't?\n5. \"Table for two\" or \"Party of eight\"? Who would you most want to share a meal with?\n\nThe point: food sets the table for connection, even with people you barely know.",
-              "leaderNotes": "Student role: ask a student ahead of time to run this game from the front. Give them the list by midweek."
+              "leaderNotes": ""
             },
             {
               "id": "bless-p-54",
@@ -505,14 +515,14 @@
               "title": "Background",
               "type": "script",
               "minutes": 3,
-              "script": "Luke is a Gospel, a true account of Jesus's life. In Jesus's time, tax collectors worked for Rome, the empire occupying Israel, and many cheated their own neighbors. They were treated like traitors. Nobody respectable would eat with them.\n\nIn God's big story, God keeps setting tables: in the garden, at the Passover, at Jesus's meals, at the Last Supper, and at the end of the story there's a feast where people from everywhere eat with God (Revelation 19:9). Tonight's meal is a preview."
+              "script": "Luke is a Gospel, a true account of Jesus's life. In Jesus's time, tax collectors worked for Rome, the empire occupying Israel, and many cheated their own neighbors. They were treated like traitors. Nobody respectable would eat with them."
             },
             {
               "id": "bless-p-57",
               "title": "Read: Luke 5:27\u201332",
               "type": "bible-verse",
               "minutes": 3,
-              "leaderNotes": "Student role: by midweek, ask a student to read the passage and send it to them to practice.",
+              "leaderNotes": "",
               "script": "27 After this, Jesus went out and saw a tax collector by the name of Levi sitting at his tax booth. \"Follow me,\" Jesus said to him, 28 and Levi got up, left everything and followed him.\n\n29 Then Levi held a great banquet for Jesus at his house, and a large crowd of tax collectors and others were eating with them. 30 But the Pharisees and the teachers of the law who belonged to their sect complained to his disciples, \"Why do you eat and drink with tax collectors and sinners?\"\n\n31 Jesus answered them, \"It is not the healthy who need a doctor, but the sick. 32 I have not come to call the righteous, but sinners to repentance.\""
             },
             {
@@ -535,21 +545,30 @@
               "title": "Point 1: The invitation came first",
               "type": "script",
               "minutes": 5,
-              "script": "[Ask first:] What does it feel like to see a story online of a hangout you weren't invited to? [Let a few answer. Name that it stings.]\n\nJesus invited Levi before Levi cleaned up his life. \"Follow me.\" That's it. Levi got up, left everything, and threw a party.\n\nSurveys keep finding that lots of teenagers feel lonely, even while always being online. So the person you're nervous to invite might be hoping someone asks. An invitation says, \"You belong here,\" and that's exactly what Jesus says to us."
+              "script": "Jesus invited Levi before Levi cleaned up his life. Two words: \u201cFollow me.\u201d Levi's answer was to leave everything and throw a party for his friends.\n\nAn invitation says, \u201cYou belong here.\u201d The person you're nervous to invite might be hoping someone asks. This week, notice who could use an invitation.",
+              "focus": "Something surprising \u2014 Jesus invites Levi as he is",
+              "verse": "\u201c\u2018Follow me,\u2019 Jesus said to him, and Levi got up, left everything and followed him\u201d (vv. 27\u201328)",
+              "supplies": []
             },
             {
               "id": "bless-p-61",
               "title": "Point 2: Jesus sat at the table everyone avoided",
               "type": "script",
               "minutes": 5,
-              "script": "The religious leaders complained: \"Why do you eat with tax collectors and sinners?\" Picture your school cafeteria. Which table would people be shocked to see Jesus sit at?\n\nHere's a confusing part. Jesus says he didn't come for \"the healthy\" or \"the righteous.\" Is he saying some people don't need him? No. He's being a little ironic. Everybody needs the doctor. The only people the doctor can't help are the ones who think they're fine.\n\nChristians believe Jesus came for all of us, the messy and the ones who look like they have it together. That means you never have to earn a seat at his table."
+              "script": "The religious leaders were offended by Jesus's dinner guests. Jesus answers that he came for people who know they need him: \u201cIt is not the healthy who need a doctor, but the sick\u201d (v. 31).\n\nEverybody needs the doctor. Jesus came for all of us, the messy and the ones who look like they have it together, so nobody has to earn a seat at his table.",
+              "focus": "Themes \u2014 who Jesus eats with",
+              "verse": "\u201cWhy do you eat and drink with tax collectors and sinners?\u201d (v. 30)",
+              "supplies": []
             },
             {
               "id": "bless-p-62",
               "title": "Point 3: Presence over performance",
               "type": "script",
               "minutes": 5,
-              "script": "[Physical moment: invite everyone to put their phone face down on the floor for the next minute. Notice how it feels.]\n\nJesus didn't grab a snack and leave. He stayed at the party and met Levi's friends. Between school, practice, work, and scrolling, we rarely give anyone our full attention. A meal slows us down long enough for walls to come down.\n\n[Leader: in a minute or less, share a meal where someone made you feel like you belonged.]\n\nYou can pick your phone back up. Remember: Jesus wants to be at the table with you, as you are, tonight."
+              "script": "Jesus didn't grab a snack and leave. He stayed at the party and met Levi's friends. Being fully present is one of the clearest ways to show someone they matter.\n\nBetween school, practice, work, and our phones, we rarely give anyone our full attention. A shared meal slows us down long enough to really listen.",
+              "focus": "Attributes of God \u2014 Jesus stays",
+              "verse": "\u201cThen Levi held a great banquet for Jesus at his house\u201d (v. 29)",
+              "supplies": []
             }
           ]
         },
@@ -566,20 +585,20 @@
               "supplies": [
                 {
                   "id": "bless-x-64",
-                  "name": "BLESS cards from week 1 (spare index cards for anyone new)",
+                  "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
                   "qty": 1,
                   "per": "person"
                 }
               ],
-              "instructions": "Same format every week. Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
-              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer.\n\nAdd this week's step: after you pray and listen, pick one of your three names and ask God, \"How could I share a meal or a snack with them this week?\" [30 seconds of silence.]"
+              "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
+              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cJesus, be with (name) today. Show them they belong.\u201d\n\nAdd this week's step: after you pray and listen, pick one of your three names and ask God, \"How could I share a meal or a snack with them this week?\" [30 seconds of silence.]"
             },
             {
               "id": "bless-p-66",
               "title": "Weekly Challenge: Share a Table",
               "type": "script",
               "minutes": 3,
-              "script": "Keep praying for your three names every day. Then try this: share food with one of them this week. Lunch counts. A snack after practice counts. Splitting fries counts.\n\nPut your phone away while you eat, ask a question, and listen. Try it and notice what happens."
+              "script": "Keep praying for your three names every day. Then try this: share food with one of them this week. Lunch counts. A snack after practice counts. Splitting fries counts.\n\nPut your phone away while you eat, ask a question, and listen. Try it and notice what happens. Bring your card next week."
             }
           ]
         },
@@ -614,7 +633,7 @@
               "title": "Discussion",
               "type": "discussion",
               "minutes": 12,
-              "script": "1. Last week you asked someone a real question. What did you hear?\n2. Has someone ever invited you in when you felt like an outsider? What did it do for you?\n3. Why do you think Levi's first move was to throw a party for his friends?\n4. I wonder which table Jesus would sit at in our cafeteria. Why that one?\n5. What's hard to believe about Jesus wanting to eat with messy people, including you?\n6. Where did you see God this week? Where did God feel far away?",
+              "script": "1. Last week you asked someone a real question. What did you hear?\n2. Think of a time someone invited you in when you felt like an outsider. What did it do for you?\n3. Why do you think Levi's first move was to throw a party for his friends?\n4. If Jesus walked into our cafeteria, which table do you think he'd sit at? Why?\n5. What's hard to believe about Jesus wanting to eat with messy people, including you?\n6. Where did you see God this week? Where did God feel far away?",
               "leaderNotes": "\u2022 Affirm before adding your view, don't correct the first answer, never require anyone to talk, and bring the group back to the passage.\n\u2022 Open the snacks and pass them around before the questions, so the group eats together while they talk (check for allergies). Some students rarely get family meals; keep the challenge simple and free."
             },
             {
@@ -650,7 +669,7 @@
       "scripture": "Matthew 25:31\u201346",
       "keyVerse": "Truly I tell you, whatever you did for one of the least of these brothers and sisters of mine, you did for me. (Matthew 25:40)",
       "bigIdea": "Serving with love means being a real friend alongside someone, not treating them like a project to fix.",
-      "objectives": "See that God values every person equally\nRecognize Jesus in the people the world overlooks\nChoose to serve with someone, not just for them",
+      "objectives": "Learn that God values every person equally\nLearn to see Jesus in the people the world overlooks\nThink about how to serve with someone, not just for them",
       "sections": [
         {
           "id": "bless-s-79",
@@ -662,8 +681,8 @@
               "title": "Welcome",
               "type": "script",
               "minutes": 4,
-              "instructions": "Same rhythm every week:\n\n\u2022 At the door: greet every student by name. If you don't know a name yet, ask, and use it tonight.\n\u2022 Newcomers: introduce each new student to a host student (chosen ahead of time) who sits with them, introduces them to their small group leader, and walks with them to group.\n\u2022 Check-in: everyone answers one quick question with a word or a thumbs up, sideways, or down. Anyone can pass.",
-              "script": "Welcome in! If this is your first time here, we're really glad you came. [Point out the host students.] These friends will hang out with you tonight so you're not on your own.\n\nLast week's challenge was to share a table. Did anyone eat with someone new? [Take one or two quick stories.]\n\nYou don't have to leave anything at the door tonight. Bring your worries, your questions, your good news, all of it. God can handle every bit of it.\n\nQuick check-in: High or low: what was the best part and the hardest part of your week? [One word each. Anyone can pass.] [Take a few answers. Anyone can pass.]"
+              "instructions": "",
+              "script": "Welcome in!\n\nLast week's challenge was to share a table. Who wants to tell us how it went? [Take one or two quick stories.]\n\nQuick check-in: High or low: what was the best part and the hardest part of your week? [One word each. Take a few answers. Anyone can pass.]"
             },
             {
               "id": "bless-p-78",
@@ -705,14 +724,14 @@
               "title": "Background",
               "type": "script",
               "minutes": 3,
-              "script": "This is a parable, a story Jesus told to teach something true. It's the last story he tells in Matthew before he goes to the cross.\n\nIn God's big story, the world won't stay broken forever. Jesus describes the very end, when the King returns and puts everything right. It turns out the new creation belongs to people who loved the way he loves."
+              "script": "This is a parable, a story Jesus told to teach something true. It's the last story he tells in Matthew before he goes to the cross."
             },
             {
               "id": "bless-p-81",
               "title": "Read: Matthew 25:31\u201346",
               "type": "bible-verse",
               "minutes": 5,
-              "leaderNotes": "Student role: by midweek, ask two students to read the passage, one reading the King's words and one reading everything else. Send it to them to practice.",
+              "leaderNotes": "",
               "script": "31 \"When the Son of Man comes in his glory, and all the angels with him, he will sit on his glorious throne. 32 All the nations will be gathered before him, and he will separate the people one from another as a shepherd separates the sheep from the goats. 33 He will put the sheep on his right and the goats on his left.\n\n34 \"Then the King will say to those on his right, 'Come, you who are blessed by my Father; take your inheritance, the kingdom prepared for you since the creation of the world. 35 For I was hungry and you gave me something to eat, I was thirsty and you gave me something to drink, I was a stranger and you invited me in, 36 I needed clothes and you clothed me, I was sick and you looked after me, I was in prison and you came to visit me.'\n\n37 \"Then the righteous will answer him, 'Lord, when did we see you hungry and feed you, or thirsty and give you something to drink? 38 When did we see you a stranger and invite you in, or needing clothes and clothe you? 39 When did we see you sick or in prison and go to visit you?'\n\n40 \"The King will reply, 'Truly I tell you, whatever you did for one of the least of these brothers and sisters of mine, you did for me.'\n\n41 \"Then he will say to those on his left, 'Depart from me, you who are cursed, into the eternal fire prepared for the devil and his angels. 42 For I was hungry and you gave me nothing to eat, I was thirsty and you gave me nothing to drink, 43 I was a stranger and you did not invite me in, I needed clothes and you did not clothe me, I was sick and in prison and you did not look after me.'\n\n44 \"They also will answer, 'Lord, when did we see you hungry or thirsty or a stranger or needing clothes or sick or in prison, and did not help you?'\n\n45 \"He will reply, 'Truly I tell you, whatever you did not do for one of the least of these, you did not do for me.'\n\n46 \"Then they will go away to eternal punishment, but the righteous to eternal life.\""
             },
             {
@@ -735,21 +754,30 @@
               "title": "Point 1: God's value is upside down",
               "type": "script",
               "minutes": 5,
-              "script": "[Ask first:] In the game, why did everyone tear through the cards? [Because we assumed that's where the value was.]\n\nWe do the same with people. We pay attention to the popular, the talented, the people who can do something for us. And we skip right past the box.\n\nJesus says every person is made in God's image and loved by God equally: the kid who eats alone, the new student, the custodian, your grandparent in the care home."
+              "script": "Both groups in the story are surprised by who the King says mattered. We tend to notice the popular, the talented, and the people who can do something for us. Jesus points to the hungry, the stranger, and the overlooked, and says, \u201cThat was me.\u201d\n\nEvery person is made in God's image and loved by him: the student who eats alone, the new kid, the custodian, a grandparent in a care home.",
+              "focus": "Something surprising \u2014 who the King says mattered",
+              "verse": "\u201cFor I was hungry and you gave me something to eat, I was thirsty and you gave me something to drink\u201d (v. 35)",
+              "supplies": []
             },
             {
               "id": "bless-p-85",
               "title": "Point 2: Jesus calls them family",
               "type": "script",
               "minutes": 5,
-              "script": "Notice what Jesus calls the hungry and the stranger: \"these brothers and sisters of mine.\" Not projects. Not \"the less fortunate.\" Family. And he says, \"You did it for me.\"\n\nNow the hard part. This passage ends with judgment, and it's heavy. Let's not skip it. Jesus takes how we treat people very seriously. But notice: neither group knew they were serving Jesus. The \"sheep\" weren't earning points. We aren't saved by serving; Christians believe we're saved by grace through Jesus. Serving is what that grace looks like when it gets into our hands and feet.\n\nIf this passage makes you nervous, that's okay. Bring that to Jesus. He's the King in the story, and he's also the one who gave his life for us."
+              "script": "Jesus doesn't call people in need projects or \u201cthe less fortunate.\u201d He calls them family. This passage ends with judgment, and it's heavy; it's okay to say so. But neither group knew they were serving Jesus. We aren't saved by serving; Christians believe we're saved by grace through Jesus.\n\nServing is what that grace looks like when it reaches our hands and feet.",
+              "focus": "Attributes of God \u2014 the King who serves",
+              "verse": "\u201cWhatever you did for one of the least of these brothers and sisters of mine, you did for me\u201d (v. 40)",
+              "supplies": []
             },
             {
               "id": "bless-p-86",
               "title": "Point 3: With, not for",
               "type": "script",
               "minutes": 5,
-              "script": "There's a difference between serving for someone and serving with them. \"For\" can be top-down: I have, you need, I help, I leave. \"With\" is side by side: I show up, I listen, I learn your name, I come back.\n\nReal love also asks why. Why is someone hungry, or always alone? Asking why helps us stand with people, not just hand things to them.\n\n[Leader: in a minute or less, share a time someone served alongside you, or a time you served \"for\" someone and learned something.]\n\nJesus didn't serve us from a distance. He came to be with us. Wherever you are tonight, he's with you too."
+              "script": "Serving for someone can be top-down: I have, you need, I help, I leave. Serving with someone is side by side: I show up, I listen, I learn your name, I come back.\n\nJesus didn't serve us from a distance. He came to be with us. This week, look for one person you could be with, not just do something for.",
+              "focus": "Themes \u2014 being with people",
+              "verse": "\u201cI was a stranger and you invited me in\u201d (v. 35)",
+              "supplies": []
             }
           ]
         },
@@ -766,21 +794,21 @@
               "supplies": [
                 {
                   "id": "bless-x-88",
-                  "name": "BLESS cards from week 1 (spare index cards for anyone new)",
+                  "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
                   "qty": 1,
                   "per": "person"
                 }
               ],
-              "instructions": "Same format every week. Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
-              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer.\n\nAdd this week's step: after you pray and listen, ask, \"God, how could I be with one of them, not just do something for them?\" [30 seconds of silence.]"
+              "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
+              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cGod, you love (name). Help me see them the way you do.\u201d\n\nAdd this week's step: after you pray and listen, ask, \"God, how could I be with one of them, not just do something for them?\" [30 seconds of silence.]"
             },
             {
               "id": "bless-p-90",
               "title": "Weekly Challenge: Serve Alongside Someone",
               "type": "script",
               "minutes": 4,
-              "script": "This week's experiment is a service challenge with real people.\n\nNotice: who in your hallway, bus, team, or neighborhood gets overlooked? Write their name on the back of your BLESS card.\n\nBe with them: do one thing alongside them as a friend. Sit with them, join something they care about, or help with what they're already doing. Learn their name and listen. Try it and notice what happens; next week we'll talk about it.",
-              "leaderNotes": "If your group can, plan an optional group serve this week with a local partner your church already knows, where students work side by side with the people they serve. Follow your church's safety policy for any off-site event."
+              "script": "This week's challenge is to serve alongside someone.\n\nNotice: who in your hallway, bus, team, or neighborhood gets overlooked? Write their name on the back of your BLESS card.\n\nBe with them: do one thing alongside them as a friend. Sit with them, join something they care about, or help with what they're already doing. Learn their name and listen. Try it and notice what happens; bring your card next week, and we'll talk about it.",
+              "leaderNotes": ""
             }
           ]
         },
@@ -802,7 +830,7 @@
               "title": "Discussion",
               "type": "discussion",
               "minutes": 12,
-              "script": "1. Last week's challenge was to share a table. What happened?\n2. Has anyone helped you in a way that made you feel small? How is a real friend different?\n3. Both groups in the story were surprised. I wonder what it would look like if our group treated the \"last\" as first. Who would be the VIPs?\n4. What's hard to understand or believe about the judgment at the end of this passage?\n5. Where did you see God this week? Where did God feel far away?\n6. Who could you be with this week, not just do something for?",
+              "script": "1. Last week's challenge was to share a table. What happened?\n2. What's the difference between someone who helps you and someone who is a real friend?\n3. Both groups in the story were surprised. What would it look like if our group treated the \"last\" as first?\n4. What's hard to understand or believe about the judgment at the end of this passage?\n5. Where did you see God this week? Where did God feel far away?\n6. Who could you be with this week, not just do something for?",
               "leaderNotes": "\u2022 Affirm before adding your view, don't correct the first answer, never require anyone to talk, and bring the group back to the passage.\n\u2022 Question 4 can stir fear. Stay calm, name that it's heavy, and point to grace: the King in the story is the Jesus who died for us. Follow up one-on-one with anyone who seems shaken."
             },
             {
@@ -838,7 +866,7 @@
       "scripture": "John 4:1\u201326, 39\u201342",
       "keyVerse": "We know that this man really is the Savior of the world. (John 4:42)",
       "bigIdea": "Jesus knows our whole story and still offers us living water, and our story can point others to His.",
-      "objectives": "See how Jesus crossed lines to offer living water\nPractice sharing a short part of their story with the five-finger Story Tool\nTake one next step with Jesus, wherever they are",
+      "objectives": "Learn how Jesus crossed lines to offer living water\nPractice telling a short part of their story with the five-finger Story Tool\nConsider one next step with Jesus, wherever they are",
       "sections": [
         {
           "id": "bless-s-99",
@@ -850,8 +878,8 @@
               "title": "Welcome",
               "type": "script",
               "minutes": 4,
-              "instructions": "Same rhythm every week:\n\n\u2022 At the door: greet every student by name. If you don't know a name yet, ask, and use it tonight.\n\u2022 Newcomers: introduce each new student to a host student (chosen ahead of time) who sits with them, introduces them to their small group leader, and walks with them to group.\n\u2022 Check-in: everyone answers one quick question with a word or a thumbs up, sideways, or down. Anyone can pass.",
-              "script": "Welcome in! If this is your first time here, we're really glad you came. [Point out the host students.] These friends will hang out with you tonight so you're not on your own.\n\nLast week's challenge was to serve alongside someone. We'll talk about that in small groups tonight.\n\nYou don't have to leave anything at the door tonight. Bring your worries, your questions, your good news, all of it. God can handle every bit of it.\n\nQuick check-in: What's a story you've told so many times your friends could tell it for you? [Take a few answers. Anyone can pass.]"
+              "instructions": "",
+              "script": "Welcome in!\n\nLast week's challenge was to serve alongside someone. We'll talk about that in small groups tonight.\n\nQuick check-in: What's a story you've told so many times your friends could tell it for you? [Take a few answers. Anyone can pass.]"
             },
             {
               "id": "bless-p-97",
@@ -880,14 +908,14 @@
               "title": "Background",
               "type": "script",
               "minutes": 3,
-              "script": "John is a Gospel written so that people \"may believe that Jesus is the Messiah\" (John 20:31). In Jesus's day, Jews and Samaritans had hated each other for centuries. Most Jews took the long way around Samaria. And men didn't talk with women they didn't know in public.\n\nIn God's big story, wells are where lives change: Abraham's servant, Jacob, and Moses all met someone at a well. Jesus offers \"living water,\" which points all the way to the river of life in the new creation (Revelation 22:1)."
+              "script": "John is a Gospel written so that people \"may believe that Jesus is the Messiah\" (John 20:31). In Jesus's day, Jews and Samaritans had hated each other for centuries. Most Jews took the long way around Samaria. And men didn't talk with women they didn't know in public."
             },
             {
               "id": "bless-p-101",
               "title": "Read: John 4:1\u201326, 39\u201342",
               "type": "bible-verse",
               "minutes": 5,
-              "leaderNotes": "Student role: ask two students by midweek to read: one reads Jesus, one reads the woman, and you read the narration. Send them the passage to practice.",
+              "leaderNotes": "",
               "script": "Now Jesus learned that the Pharisees had heard that he was gaining and baptizing more disciples than John\u2014 2 although in fact it was not Jesus who baptized, but his disciples. 3 So he left Judea and went back once more to Galilee.\n\n4 Now he had to go through Samaria. 5 So he came to a town in Samaria called Sychar, near the plot of ground Jacob had given to his son Joseph. 6 Jacob's well was there, and Jesus, tired as he was from the journey, sat down by the well. It was about noon.\n\n7 When a Samaritan woman came to draw water, Jesus said to her, \"Will you give me a drink?\" 8 (His disciples had gone into the town to buy food.)\n\n9 The Samaritan woman said to him, \"You are a Jew and I am a Samaritan woman. How can you ask me for a drink?\" (For Jews do not associate with Samaritans.)\n\n10 Jesus answered her, \"If you knew the gift of God and who it is that asks you for a drink, you would have asked him and he would have given you living water.\"\n\n11 \"Sir,\" the woman said, \"you have nothing to draw with and the well is deep. Where can you get this living water? 12 Are you greater than our father Jacob, who gave us the well and drank from it himself, as did also his sons and his livestock?\"\n\n[Continue reading from a Bible through verse 26.]\n\n25 The woman said, \"I know that Messiah\" (called Christ) \"is coming. When he comes, he will explain everything to us.\" 26 Then Jesus declared, \"I, the one speaking to you\u2014I am he.\"\n\n39 Many of the Samaritans from that town believed in him because of the woman's testimony, \"He told me everything I ever did.\" 40 So when the Samaritans came to him, they urged him to stay with them, and he stayed two days. 41 And because of his words many more became believers.\n\n42 They said to the woman, \"We no longer believe just because of what you said; now we have heard for ourselves, and we know that this man really is the Savior of the world.\""
             },
             {
@@ -910,36 +938,31 @@
               "title": "Point 1: Jesus crossed the lines first",
               "type": "script",
               "minutes": 5,
-              "script": "[Ask first:] At your school, who isn't \"supposed\" to talk to whom? [Take a few answers.]\n\nJesus was tired and thirsty, and he started the conversation by asking her for something: \"Will you give me a drink?\" He crossed the lines of race, religion, and reputation, and he let her see that he needed something too.\n\nSharing your faith doesn't start with a speech. It starts like this: noticing someone, crossing a line nobody else will, and asking a real question."
+              "script": "Jews and Samaritans didn't talk, and men didn't talk with women they didn't know in public. Jesus crossed both lines, and he started by asking her for something.\n\nSharing your faith doesn't start with a speech. It starts with noticing someone, crossing a line nobody else will, and asking a real question.",
+              "focus": "Something surprising \u2014 Jesus starts the conversation",
+              "verse": "\u201cWill you give me a drink?\u201d (v. 7)",
+              "supplies": []
             },
             {
               "id": "bless-p-107",
               "title": "Point 2: Jesus knew her whole story and offered living water",
               "type": "script",
-              "minutes": 6,
-              "supplies": [
-                {
-                  "id": "bless-x-105",
-                  "name": "A clear pitcher of water",
-                  "qty": 1,
-                  "per": "total"
-                },
-                {
-                  "id": "bless-x-106",
-                  "name": "A clear cup",
-                  "qty": 1,
-                  "per": "total"
-                }
-              ],
-              "script": "[Slowly pour water into the cup so everyone can hear it.] Everybody's thirsty for something: to be known, to be loved, to matter.\n\nJesus tells her he knows she's had five husbands and is living with someone now. People often read this as if she was a scandal. But in her world, women usually couldn't choose divorce. She may have been widowed or abandoned again and again. Either way, Jesus names her real story without shaming her, and then he tells her who he is: \"I, the one speaking to you\u2014I am he.\"\n\nHere's what Christians believe: Jesus is the Messiah, the Savior of the world. He lived, died for our sins, and rose again, so that anyone can be forgiven and have new life with God that starts now and lasts forever. He knows your whole story too, the parts you're proud of and the parts you hide, and he still offers living water."
+              "minutes": 5,
+              "supplies": [],
+              "script": "Jesus names her real story without shaming her, then tells her who he is. Christians believe Jesus is the Messiah, the Savior of the world. He lived, died for our sins, and rose again, so anyone can be forgiven and have new life with God that starts now.\n\nHe knows your whole story too, the parts you're proud of and the parts you hide, and he still offers living water.",
+              "focus": "Attributes of God \u2014 he knows us and still offers life",
+              "verse": "\u201cI, the one speaking to you\u2014I am he\u201d (v. 26)"
             },
             {
               "id": "bless-p-108",
-              "title": "Point 3: Her story pointed to His",
+              "title": "Point 3: Her story pointed to his",
               "type": "script",
               "minutes": 5,
-              "script": "She ran back to the town she'd been avoiding and said, \"Come, see a man who told me everything I ever did.\" She didn't have every answer. She still had questions. She just told what happened and invited people to come and see.\n\nAnd it worked: \"Many\u2026 believed in him because of the woman's testimony.\" Then they met Jesus for themselves (v. 42). Your job isn't to convince anyone. It's to point.\n\n[Leader: share your own story in about one minute, using the five fingers you're about to teach. Keep it short and honest.]",
-              "leaderNotes": "Optional student role: ask a student ahead of time if they'd like to share a one-minute story of where they have seen God. Never put a student on the spot."
+              "script": "She didn't have every answer. She told what happened and invited people to come and see. Then they met Jesus for themselves (v. 42).\n\nYour job isn't to convince anyone. It's to point to Jesus with your own story.",
+              "leaderNotes": "",
+              "focus": "Repetition \u2014 come and see",
+              "verse": "\u201cMany of the Samaritans from that town believed in him because of the woman's testimony\u201d (v. 39)",
+              "supplies": []
             }
           ]
         },
@@ -986,13 +1009,13 @@
               "supplies": [
                 {
                   "id": "bless-x-114",
-                  "name": "BLESS cards from week 1 (spare index cards for anyone new)",
+                  "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
                   "qty": 1,
                   "per": "person"
                 }
               ],
-              "instructions": "Same format every week. Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
-              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer.\n\nAdd this week's step: after you pray and listen, ask, \"God, open a door for me to share part of my story with one of them.\" [30 seconds of silence.]"
+              "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried.",
+              "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cJesus, you know (name)'s whole story. Show them your love.\u201d\n\nAdd this week's step: after you pray and listen, ask, \"God, open a door for me to share part of my story with one of them.\" [30 seconds of silence.]"
             },
             {
               "id": "bless-p-116",
@@ -1021,7 +1044,7 @@
               "title": "Discussion",
               "type": "discussion",
               "minutes": 14,
-              "script": "1. Last week you served alongside someone. What did you see and feel? What's broken there?\n2. What does our faith say about it, and what might God be calling you to do next?\n3. Why do you think the woman ran to tell the people she'd been avoiding?\n4. I wonder what it was like for her to be fully known and not rejected. What would that be like for you?\n5. What questions do you or your friends still have about God, Jesus, or church?\n6. Where did you see God this week? Where did God feel far away?",
+              "script": "1. Last week you served alongside someone. What did you see and feel? What's broken there?\n2. What does our faith say about it, and what might God be calling you to do next?\n3. Why do you think the woman ran to tell the people she'd been avoiding?\n4. What do you think it was like for her to be fully known and not rejected? What would that be like for you?\n5. What questions do you or your friends still have about God, Jesus, or church?\n6. Where did you see God this week? Where did God feel far away?",
               "leaderNotes": "\u2022 Affirm before adding your view, don't correct the first answer, never require anyone to talk, and bring the group back to the passage.\n\u2022 Questions 1\u20132 debrief last week's service challenge. Never bring up response cards in group; follow up one-on-one."
             },
             {
