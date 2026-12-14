@@ -414,7 +414,7 @@ const LeaderGuide: React.FC<{ series: Series; weeks: Service[] }> = ({ series, w
     </div>
     <p className="pr-label" style={{ marginTop: '20pt' }}>Symbols in use</p>
     <div className="pr-legend">
-      {LEGEND.map(([Icon, name, text]) => (
+      {LEGEND.filter(([, name]) => name !== 'Going deeper' || weeks.some((w) => w.sections.some((sec) => sec.parts.some((pt) => pt.optional)))).map(([Icon, name, text]) => (
         <div key={name}><span className="pr-ico"><Icon /></span><p><b>{name}</b><span>{text}</span></p></div>
       ))}
     </div>
@@ -652,7 +652,6 @@ const SessionOverview: React.FC<{ service: Service; series?: Series; schedule: R
           );
         })}
       </table>
-      <p className="pr-ov-foot">⊕ Going deeper parts are optional extras if you have time. They aren't counted in the run time.</p>
     </section>
   );
 };
@@ -979,7 +978,7 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
   return (
     <>
       {lead}
-      <article data-part={part.id} className={`pr-p ${part.optional ? 'deeper' : ''} ${point ? 'point' : ''} ${lead ? 'first' : ''} ${part.pageBreak ? 'pr-break-after' : ''}`}>
+      <article data-part={part.id} className={`pr-p ${studyQuestions ? 'pr-study' : ''} ${part.optional ? 'deeper' : ''} ${point ? 'point' : ''} ${lead ? 'first' : ''} ${part.pageBreak ? 'pr-break-after' : ''}`}>
         {head}
         {rows}
       </article>

@@ -555,3 +555,7 @@
 /* ---------- Family page: its own handout, no leader-guide footer ---------- */
 .pr-handout { page: handout; }
 .pr-family-strip .pr-family-label { color: var(--c) !important; margin-bottom: 4pt !important; }
+
+/* A S.T.A.R.S. study (the prompts with its questions) starts a new page and never splits. */
+.pr-p.pr-study { break-before: page; break-inside: avoid; }
+.pr-preview .pr-p.pr-study { margin: 0.7in -0.65in 0; padding: 0.6in 0.65in 4pt; border-top: 20px solid #E9EDF3; }

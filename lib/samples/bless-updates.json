@@ -1065,5 +1065,89 @@
   "field": "script",
   "from": "1. Last week you served alongside someone. What did you see and feel? What's broken there?\n2. What does our faith say about it, and what might God be calling you to do next?\n3. Why do you think the woman ran to tell the people she'd been avoiding?\n4. I wonder what it was like for her to be fully known and not rejected. What would that be like for you?\n5. What questions do you or your friends still have about God, Jesus, or church?\n6. Where did you see God this week? Where did God feel far away?",
   "to": "1. Last week you served alongside someone. What did you see and feel? What's broken there?\n2. What does our faith say about it, and what might God be calling you to do next?\n3. Why do you think the woman ran to tell the people she'd been avoiding?\n4. What do you think it was like for her to be fully known and not rejected? What would that be like for you?\n5. What questions do you or your friends still have about God, Jesus, or church?\n6. Where did you see God this week? Where did God feel far away?"
+ },
+ {
+  "service": "bless-week-2",
+  "part": "bless-p-45",
+  "field": "supplies",
+  "from": [
+   {
+    "id": "bless-x-44",
+    "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
+    "qty": 1,
+    "per": "person"
+   }
+  ],
+  "to": [
+   {
+    "id": "bless-x-44",
+    "name": "Spare BLESS cards for anyone new",
+    "qty": 5,
+    "per": "total"
+   }
+  ]
+ },
+ {
+  "service": "bless-week-3",
+  "part": "bless-p-65",
+  "field": "supplies",
+  "from": [
+   {
+    "id": "bless-x-64",
+    "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
+    "qty": 1,
+    "per": "person"
+   }
+  ],
+  "to": [
+   {
+    "id": "bless-x-64",
+    "name": "Spare BLESS cards for anyone new",
+    "qty": 5,
+    "per": "total"
+   }
+  ]
+ },
+ {
+  "service": "bless-week-4",
+  "part": "bless-p-89",
+  "field": "supplies",
+  "from": [
+   {
+    "id": "bless-x-88",
+    "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
+    "qty": 1,
+    "per": "person"
+   }
+  ],
+  "to": [
+   {
+    "id": "bless-x-88",
+    "name": "Spare BLESS cards for anyone new",
+    "qty": 5,
+    "per": "total"
+   }
+  ]
+ },
+ {
+  "service": "bless-week-5",
+  "part": "bless-p-115",
+  "field": "supplies",
+  "from": [
+   {
+    "id": "bless-x-114",
+    "name": "BLESS cards from week 1 (spare printed cards for anyone new)",
+    "qty": 1,
+    "per": "person"
+   }
+  ],
+  "to": [
+   {
+    "id": "bless-x-114",
+    "name": "Spare BLESS cards for anyone new",
+    "qty": 5,
+    "per": "total"
+   }
+  ]
  }
 ]
