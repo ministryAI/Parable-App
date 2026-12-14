@@ -15,7 +15,7 @@ export const sectionsFor = (service: Service, roles: Section['role'][]) => shown
 const isIcebreaker = (p: Part) => /ice.?breaker|warm.?up|get(ting)? to know/i.test(p.title);
 // A weekly challenge is something said to the group, not a game with "challenge" in its name.
 export const isChallenge = (p: Part) =>
-  !['game', 'group-activity', 'craft'].includes(p.type) && /challenge|this week|take.?home|try it|apply/i.test(p.title) && !!(p.script.trim() || p.instructions.trim());
+  !['game', 'group-activity', 'craft'].includes(p.type) && /challenge|this week|take.?home|try it|apply|next steps?/i.test(p.title) && !!(p.script.trim() || p.instructions.trim());
 const text = (p?: Part) => (p ? stripCues(p.script.trim() || p.instructions.trim()) : '');
 
 // Everything a small group leader needs, pulled out of the small group sections.

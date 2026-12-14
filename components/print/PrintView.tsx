@@ -597,7 +597,7 @@ const SessionPlan: React.FC<{ service: Service; series?: Series }> = ({ service,
                   <p>{clip(a.instructions.trim() ? listItems(a.instructions).join(' ') : a.script, 150)}</p>
                 </div>
               ))}
-              {challenge && <div className="pr-engage-item challenge"><b>Challenge</b><p>{clip(challenge, 180)}</p></div>}
+              {challenge && <div className="pr-engage-item challenge"><b>Challenge</b><p>{clip(listItems(challenge).length > 1 ? listItems(challenge).map((x) => x.replace(/[.\s]*$/, '.')).join(' ') : challenge, 180)}</p></div>}
             </div>
           )}
           <p className="pr-label">Before you teach</p>
@@ -699,7 +699,7 @@ const SmallGroupPage: React.FC<{ service: Service; series?: Series }> = ({ servi
             {g.challenge && (
               <div className="pr-sg-apply">
                 <p className="pr-label">This week</p>
-                {paragraphs(g.challenge).map((para, i) => <p key={i}>{para}</p>)}
+                <Blocks text={g.challenge} />
               </div>
             )}
           </div>
@@ -761,13 +761,16 @@ const fmtQty = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(1));
 
 const SectionBlock: React.FC<{ service: Service; section: Section; schedule: Record<string, string>; index?: number }> = ({ service, section, schedule, index }) => {
   const parts = visibleParts(section);
-  // A scripture reading followed by a discussion: that discussion is the study, so it prints the
-  // S.T.A.R.S. prompts with its questions beside them, and the reading just prints the passage.
-  const pairedWith = (i: number) => {
-    const next = parts[i + 1];
-    return isReadingPart(parts[i]) && next?.type === 'discussion' && listItems(next.script).length > 0 ? next : undefined;
+  // The study: a part titled S.T.A.R.S., or a discussion right after a reading. It prints the S.T.A.R.S.
+  // prompts with its questions beside them, so the reading itself just prints the passage.
+  const isStudy = (i: number) => {
+    const part = parts[i];
+    if (!part) return false;
+    if (STUDY_TITLE.test(part.title)) return true;
+    return i > 0 && isReadingPart(parts[i - 1]) && part.type === 'discussion' && listItems(part.script).length > 0;
   };
-  const study = new Set(parts.map((_, i) => pairedWith(i)?.id).filter(Boolean));
+  const study = new Set(parts.filter((_, i) => isStudy(i)).map((p) => p.id));
+  const hasStudy = parts.some((_, i) => isStudy(i));
   return (
     <section className={`pr-sec ${section.pageBreak ? 'pr-break-after' : ''}`}>
       {parts.map((part, i) => (
@@ -777,7 +780,7 @@ const SectionBlock: React.FC<{ service: Service; section: Section; schedule: Rec
           part={part}
           time={schedule[part.id]}
           studyQuestions={study.has(part.id) ? listItems(part.script) : undefined}
-          noStudy={!!pairedWith(i)}
+          noStudy={hasStudy}
           lead={i === 0 && (
             <header className="pr-sec-head">
               <p className="pr-eyebrow">
@@ -881,13 +884,27 @@ const STARS: [string, string, string][] = [
   ['R', 'epetition', 'What occurs more than once?'],
   ['S', 'omething surprising', 'What was unexpected?'],
 ];
-const Stars: React.FC<{ questions?: string[] }> = ({ questions }) => (
+// A study part titled "S.T.A.R.S." (any punctuation).
+const STUDY_TITLE = /^\s*s\W*t\W*a\W*r\W*s\b/i;
+// A lesson can give its own example under a letter: a DO line like "Themes: Examples could be prayer…".
+const starsNotes = (instructions: string) => {
+  const notes: Record<number, string> = {};
+  const rest: string[] = [];
+  instructions.split('\n').forEach((line) => {
+    const m = line.match(/^\s*(?:[-*•]\s*)?(something familiar|themes|attributes of god|repetition|something surprising)\s*[:—–-]\s*(.+)$/i);
+    const i = m ? STARS.findIndex(([l, r]) => (l + r).toLowerCase() === m[1].toLowerCase()) : -1;
+    if (m && i >= 0 && notes[i] === undefined) notes[i] = m[2].trim();
+    else rest.push(line);
+  });
+  return { notes, rest: rest.join('\n').trim() };
+};
+const Stars: React.FC<{ questions?: string[]; notes?: Record<number, string> }> = ({ questions, notes = {} }) => (
   <div className="pr-stars-wrap">
     <p className="pr-stars-intro">Explore the passage with the <b>S.T.A.R.S.</b> method.</p>
     <div className={`pr-stars ${questions?.length ? 'two' : ''}`}>
       <ol className="pr-stars-list">
         {STARS.map(([letter, rest, prompt], i) => (
-          <li key={i}><b><span>{letter}</span>{rest}</b><p>{prompt}</p></li>
+          <li key={i}><b><span>{letter}</span>{rest}</b><p>{notes[i] ?? prompt}</p></li>
         ))}
       </ol>
       {questions && questions.length > 0 && (
@@ -930,6 +947,9 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
       </div>
     </div>
   );
+  // In a study, "Themes: …" style lines are examples for the S.T.A.R.S. prompts, not instructions.
+  const studyNotes = studyQuestions ? starsNotes(part.instructions) : null;
+  const doText = studyNotes ? studyNotes.rest : part.instructions;
   const rows = [
     point && (part.focus.trim() || part.verse.trim()) && (
       <div key="point" className="pr-pt">
@@ -942,7 +962,7 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
         <ul className="pr-need">{supplies.map((s) => <li key={s.id}><b>{fmtQty(supplyTotal(s, service))}</b> {s.name}</li>)}</ul>
       </M>
     ),
-    part.instructions.trim() && <M key="do" label="Do"><Blocks text={part.instructions} /></M>,
+    doText.trim() && <M key="do" label="Do"><Blocks text={doText} /></M>,
     part.script.trim() && !(studyQuestions && isQuestions) && (
       isQuestions ? (
         <M key="say" label="Ask">
@@ -958,7 +978,7 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
         <M key="say" label={point ? 'Lesson' : 'Say'}><Blocks text={part.script} serif /></M>
       )
     ),
-    (studyQuestions || (isReading && !noStudy)) && <M key="stars" label="Study"><Stars questions={studyQuestions} /></M>,
+    (studyQuestions || (isReading && !noStudy)) && <M key="stars" label="Study"><Stars questions={studyQuestions} notes={studyNotes?.notes} /></M>,
     links.length > 0 && (
       <M key="screen" label="Screen">
         <div className="pr-links">

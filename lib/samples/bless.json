@@ -52,7 +52,7 @@
       "title": "Begin With Prayer",
       "scripture": "Colossians 1:3\u201312",
       "keyVerse": "For this reason, since the day we heard about you, we have not stopped praying for you. (Colossians 1:9)",
-      "bigIdea": "Before we try to reach people, we pray for them. Prayer is an ongoing conversation with a God who already loves them.",
+      "bigIdea": "Before we try to reach people, we pray for them.",
       "objectives": "Learn to notice the people God has placed in their life, using FRANCS\nPray together for three of those people\nLearn that prayer is an ongoing conversation with God, not a one-time wish list",
       "sections": [
         {
@@ -62,11 +62,15 @@
           "parts": [
             {
               "id": "bless-p-1",
-              "title": "Welcome",
+              "title": "Introduction",
               "type": "script",
-              "minutes": 4,
+              "minutes": 2,
               "instructions": "",
-              "script": "Welcome in! Tonight we start a new series called B.L.E.S.S. Five weeks, five simple ways to join what God is already doing in the people around you.\n\nQuick check-in: What's your phone battery at right now? [Students can hold up fingers: 1 for almost dead, 5 for full.] [Take a few answers. Anyone can pass.]"
+              "script": "Today we will be talking about the power of praying for our friends, family, and community members who do not yet know Jesus.",
+              "supplies": [],
+              "leaderNotes": "",
+              "verse": "",
+              "focus": ""
             },
             {
               "id": "bless-p-4",
@@ -76,26 +80,28 @@
               "supplies": [
                 {
                   "id": "bless-x-2",
-                  "name": "Your phone",
-                  "qty": 1,
-                  "per": "total"
-                },
-                {
-                  "id": "bless-x-3",
-                  "name": "A charger",
+                  "name": "An image of a dead battery icon, or your phone",
                   "qty": 1,
                   "per": "total"
                 }
               ],
-              "instructions": "Hold up your phone. Have a short, real story ready about your phone dying at the worst time.",
-              "script": "What's the worst possible moment for your phone to die? [Take answers: the middle of a game, when you need a ride, right before you send the text.]\n\n[Share your story in a minute or less.]\n\n___\n\n[Hold up the charger.] When a phone dies, people will ask total strangers for a charger. We know a phone without power is just a very expensive rock.\n\nFollowing Jesus can work the same way. We try to be kind, to invite people, to be a light, and we wonder why we feel drained. Tonight is about the power source."
+              "instructions": "Have an image of a dead battery icon or hold up a personal phone.",
+              "script": "What would be the worst time for your phone to die? Have you ever had your phone die at an awkward time?\n\n[Allow time for answers; have a personal story ready.]\n\n___\n\nI have seen people shamelessly ask strangers to borrow a charger. When a phone dies, people get irritable. The same is true for us and prayer. We try to share God's love or shine a light without connecting to the true power source!",
+              "leaderNotes": "",
+              "verse": "",
+              "focus": ""
             },
             {
               "id": "bless-p-5",
               "title": "Transition",
               "type": "prayer",
               "minutes": 2,
-              "script": "\"Begin with prayer\" is the B in BLESS, and it comes first for a reason. Everything else runs on it.\n\nLet's start the way we want to keep going. [Pray briefly, asking the Holy Spirit to teach the group through the passage and to meet anyone who is carrying something heavy tonight.]"
+              "script": "\u201cBegin with Prayer\u201d is the first missional practice in our BLESS evangelism toolkit.\n\nBefore we dig into prayer and today's passage, let's pause to ask the Holy Spirit to shine light on the text, be our teacher, and transform us.",
+              "instructions": "",
+              "supplies": [],
+              "leaderNotes": "",
+              "verse": "",
+              "focus": ""
             }
           ]
         },
@@ -105,27 +111,40 @@
           "role": "large",
           "parts": [
             {
-              "id": "bless-p-7",
-              "title": "Background",
-              "type": "script",
-              "minutes": 3,
-              "script": "Colossians is a letter. Paul wrote it from prison to a young church in Colossae, a small town in what is now Turkey. Paul had never even been there.\n\nThe church started because one ordinary guy named Epaphras heard about Jesus, went home, and told his friends. Later in the letter Paul says Epaphras is \"always wrestling in prayer\" for them (4:12)."
-            },
-            {
               "id": "bless-p-8",
               "title": "Read: Colossians 1:3\u201312",
               "type": "bible-verse",
               "minutes": 3,
-              "instructions": "Read Colossians 1:3\u201312 aloud, or ask a student who wants to read. Everyone else can follow along in a Bible or on a phone.",
-              "leaderNotes": ""
+              "instructions": "",
+              "leaderNotes": "",
+              "script": "\u201cWe always thank God, the Father of our Lord Jesus Christ, when we pray for you, because we have heard of your faith\u2026 the gospel is bearing fruit and growing throughout the whole world\u2026 You learned it from Epaphras, our dear fellow servant, who is a faithful minister of Christ\u2026 For this reason, since the day we heard about you, we have not stopped praying for you. We continually ask God to fill you with the knowledge of his will\u2026 bearing fruit in every good work, growing in the knowledge of God\u2026\u201d",
+              "supplies": [],
+              "verse": "",
+              "focus": ""
+            },
+            {
+              "id": "bless-p-7",
+              "title": "Theological Insight",
+              "type": "script",
+              "minutes": 3,
+              "script": "Paul's letter to the Colossians exists in our Bible today because one person who was not an apostle went home and told friends about Jesus.\n\n\u2022 Epaphras (Colossians 1:7, 4:12) was one of the first to bless others with the gospel. He was \u201calways wrestling in prayer\u201d for friends and neighbors.\n\u2022 Purpose of the letter: Paul wrote to strengthen the faith of the Colossians and help them work together to share Jesus.",
+              "instructions": "",
+              "supplies": [],
+              "leaderNotes": "",
+              "verse": "",
+              "focus": ""
             },
             {
               "id": "bless-p-9",
               "title": "S.T.A.R.S.",
               "type": "discussion",
-              "minutes": 6,
-              "instructions": "Walk through the passage with the S.T.A.R.S. prompts below. Take a few answers for each letter, then ask the questions. There are no wrong answers.",
-              "script": "1. What do you hear God saying to you through this passage?\n2. What stood out to you about how Paul prays for people he has never met?\n3. What was surprising about this passage?\n4. What feelings or emotions stirred in you in response to this passage?"
+              "minutes": 8,
+              "instructions": "Something familiar: Things you have heard about before. Examples could be fruit, the fruit of the Spirit, or endurance.\nThemes: What theme sticks out? Examples could be prayer, and praying for specific things like knowledge of God.\nAttributes of God: What does this say about God? (His glorious power; he enables us.)\nRepetition: What occurs more than once? Look for words like \u201call,\u201d \u201cevery,\u201d or \u201ccontinually.\u201d\nSomething surprising: What was unexpected? Discuss what stood out immediately to the students.",
+              "script": "",
+              "supplies": [],
+              "leaderNotes": "",
+              "verse": "",
+              "focus": ""
             }
           ]
         },
@@ -136,33 +155,39 @@
           "parts": [
             {
               "id": "bless-p-11",
-              "title": "Point 1: Prayer is a conversation, not a one-time wish list",
+              "title": "Point 1: Prayer is a habit, not a one-time wish list.",
               "type": "script",
               "minutes": 5,
-              "script": "Paul says it again and again: \u201cWe always thank God\u2026 when we pray\u201d (v. 3), \u201cWe have not stopped praying for you\u201d (v. 9), \u201cWe continually ask\u201d (v. 9). For Paul, prayer isn't a one-time request. It's an ongoing conversation with a God who already loves the people he's praying for.\n\nWe can pray the same way. We don't pray once and move on; we keep coming back, because prayer is a relationship with Jesus.",
-              "focus": "Repetition \u2014 prayer that keeps going",
-              "verse": "\u201cWe have not stopped praying for you\u201d (v. 9)",
-              "supplies": []
+              "script": "Prayer isn't a one-time wish list. It is a constant conversation with God as we seek for our family, friends, and neighbors to know Jesus. Epaphras didn't just pray once in a while\u2014he built a habit of ongoing prayer.",
+              "focus": "Repetition",
+              "verse": "\u201cAlways\u2026 when we pray\u201d (v. 3), \u201cnot stopped praying\u201d (v. 9), and \u201ccontinually ask\u201d (v. 9).",
+              "supplies": [],
+              "instructions": "",
+              "leaderNotes": ""
             },
             {
               "id": "bless-p-14",
-              "title": "Point 2: Prayer asks for growth, not just gifts",
+              "title": "Point 2: Prayer is about growth, not gifts.",
               "type": "script",
               "minutes": 5,
               "supplies": [],
-              "script": "Paul doesn't pray for the Colossians to have an easier life or more stuff. He prays that they would grow: in knowing God, in wisdom, and in strength to keep going. The good news itself is \u201cbearing fruit and growing throughout the whole world\u201d (v. 6).\n\nWhen we pray for our friends, we can ask for more than a better week. We can ask God to grow something real in them: peace, hope, and knowing Jesus.",
-              "focus": "Something surprising \u2014 what Paul asks for",
-              "verse": "\u201cBearing fruit\u2026 growing in the knowledge of God\u201d (v. 10)"
+              "script": "The gospel is alive and brings growth! Like the Sea of Galilee, it is meant to produce life. When we connect to God, we can expect to see new growth in our lives and in those we pray for.",
+              "focus": "Repetition",
+              "verse": "The gospel is \u201cbearing fruit and growing\u201d (v. 6), and the people are \u201cbearing fruit in every good work\u201d (v. 10).",
+              "instructions": "",
+              "leaderNotes": ""
             },
             {
               "id": "bless-p-15",
-              "title": "Point 3: Prayer is for everyone",
+              "title": "Point 3: Prayer is for \u201call\u201d and \u201cevery,\u201d not just some.",
               "type": "script",
               "minutes": 5,
-              "script": "Paul keeps using the word \u201call\u201d: love for all God's people, all wisdom, all power. Prayer isn't only for leaders or for people who have it together. God hears every prayer, from anyone, for anyone.\n\nYou don't need fancy words to pray. Start with a name and one sentence. Jesus welcomes you as you are, with whatever words you have.",
-              "focus": "Themes \u2014 all, not just some",
-              "verse": "\u201cThe love you have for all God's people\u201d (v. 4)",
-              "supplies": []
+              "script": "God doesn't want just a piece of our lives. God wants to bless every part of us so we can bless everyone around us. God can use anyone, from anywhere, to bless everyone.",
+              "focus": "Repetition",
+              "verse": "\u201cLove\u2026 for all God's people\u201d (v. 4), \u201call the wisdom\u201d (v. 9), \u201cplease him in every way\u201d (v. 10), and \u201cstrengthened with all power\u201d (v. 11).",
+              "supplies": [],
+              "instructions": "",
+              "leaderNotes": ""
             }
           ]
         },
@@ -173,7 +198,7 @@
           "parts": [
             {
               "id": "bless-p-20",
-              "title": "Mapping Your People (FRANCS)",
+              "title": "Mapping Your Influence (FRANCS)",
               "type": "group-activity",
               "minutes": 8,
               "supplies": [
@@ -196,23 +221,23 @@
                   "per": "person"
                 }
               ],
-              "instructions": "FRANCS helps students notice the people God has placed around them. Give everyone paper and a pen. Read each category aloud and give students a moment to write names:\n\n\u2022 Friends: Who do you choose to spend time with?\n\u2022 Relatives: Who is in your family, near or far?\n\u2022 Acquaintances: Who do you cross paths with regularly?\n\u2022 Neighbors: Who lives near you?\n\u2022 Classmates: Who do you see in class, at lunch, on the bus, or at practice?\n\u2022 Strangers: Who do you pass often but have never really met?\n\nThen hand out a BLESS card to each student (printed from the card sheets after this week's family page, or an index card). Ask them to choose three names from their map and write them on the card. Suggest they keep it in a phone case, wallet, or planner. They'll use it every week."
-            },
-            {
-              "id": "bless-p-22",
-              "title": "Practice: The Three Names",
-              "type": "prayer",
-              "minutes": 3,
-              "supplies": [],
-              "instructions": "Have students hold the BLESS card they just made. Keep the room quiet and unhurried.",
-              "script": "Hold your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cGod, (name) matters to you. Be close to them today.\u201d\n\nNow let's pray for them together for the first time. [Lead a one-sentence prayer: \"God, these are people you love. Help them know you, and help me love them well.\" Then 30 more seconds of silence.]"
+              "instructions": "The FRANCS model is a tool to help you think about, pray for, and bless the people around you. Write down names in each category.\n\n\u2022 Friends: Who do you choose to spend time with regularly?\n\u2022 Relatives: Who is in your immediate and extended family?\n\u2022 Acquaintances: Who do you cross paths with regularly?\n\u2022 Neighbors: Who can you pray for in your neighborhood?\n\u2022 Classmates: Who do you see regularly in class, the lunchroom, or the bus?\n\u2022 Strangers: Who do you pass often but have never really met?",
+              "script": "",
+              "leaderNotes": "",
+              "verse": "",
+              "focus": ""
             },
             {
               "id": "bless-p-23",
-              "title": "Weekly Challenge: Pray for Your Three Names",
+              "title": "Next Steps",
               "type": "script",
-              "minutes": 2,
-              "script": "Pray for your three names once a day, and notice what happens in them and in you.\n\nIt can take ten seconds. Set a daily reminder on your phone, or pray when you see the card. Bring your card back next week. We'll use it every week, and we'll talk about what you noticed."
+              "minutes": 4,
+              "script": "1. Circle names: Take a moment to pray, then circle the names you sense God inviting you to focus on, and write them on your BLESS card.\n2. Make a plan: Set a reminder on your phone or planner to pray for them every day.\n3. Find a partner: Share your plan with someone who can check in on you and cheer you on.\n\nBring your BLESS card back next week. We'll use it every week.",
+              "instructions": "",
+              "supplies": [],
+              "leaderNotes": "",
+              "verse": "",
+              "focus": ""
             }
           ]
         },
