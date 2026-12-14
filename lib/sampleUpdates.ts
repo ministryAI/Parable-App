@@ -1,11 +1,23 @@
-import { Series, Service } from '../types';
+import { Part, Series, Service } from '../types';
+import { newPart } from './factory';
 import bless from './samples/bless.json';
 import blessUpdates from './samples/bless-updates.json';
 
 // Corrections to the built-in sample, applied to saved copies on load. Each one replaces a field only
 // while it still holds the sample's old text: anything the leader has rewritten is left alone.
 
-interface Update { service: string; part?: string; field: string; from: unknown; to: unknown }
+interface Update {
+  service: string;
+  part?: string;
+  field: string;
+  from: unknown;
+  to: unknown;
+  // 'remove' drops a part still word for word as the sample wrote it; 'insert' adds a new sample part
+  // after or before another, if the lesson doesn't have it yet.
+  op?: 'remove' | 'insert';
+  after?: string;
+  before?: string;
+}
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
 // Supplies get fresh ids in some saves, so compare what a leader sees: names, amounts, how they scale.
@@ -21,6 +33,27 @@ export const applySampleUpdates = (services: Service[], updates: Update[] = bles
     if (!mine) return service;
     let next = service;
     for (const u of mine) {
+      if (u.op === 'remove') {
+        const was = u.from as { title: string; script: string; instructions: string };
+        const untouched = (p: Part) => p.id === u.part && p.title === was.title && p.script.trim() === was.script.trim() && p.instructions.trim() === was.instructions.trim();
+        next = { ...next, sections: next.sections.map((sec) => ({ ...sec, parts: sec.parts.filter((p) => !untouched(p)) })) };
+        continue;
+      }
+      if (u.op === 'insert') {
+        if (next.sections.some((sec) => sec.parts.some((p) => p.id === u.part))) continue;
+        const anchor = u.after ?? u.before;
+        const part = newPart(u.to as Record<string, unknown>);
+        next = {
+          ...next,
+          sections: next.sections.map((sec) => {
+            const i = sec.parts.findIndex((p) => p.id === anchor);
+            if (i < 0) return sec;
+            const at = u.after ? i + 1 : i;
+            return { ...sec, parts: [...sec.parts.slice(0, at), part, ...sec.parts.slice(at)] };
+          }),
+        };
+        continue;
+      }
       if (!u.part) {
         const cur = (next as unknown as Record<string, unknown>)[u.field];
         if (same(cur, u.from)) next = { ...next, [u.field]: u.to };

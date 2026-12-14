@@ -1149,5 +1149,105 @@
     "per": "total"
    }
   ]
+ },
+ {
+  "service": "bless-week-1",
+  "op": "remove",
+  "part": "bless-p-22",
+  "field": "*",
+  "from": {
+   "title": "Practice: The Three Names",
+   "script": "Hold your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cGod, (name) matters to you. Be close to them today.\u201d\n\nNow let's pray for them together for the first time. [Lead a one-sentence prayer: \"God, these are people you love. Help them know you, and help me love them well.\" Then 30 more seconds of silence.]",
+   "instructions": "Have students hold the BLESS card they just made. Keep the room quiet and unhurried."
+  },
+  "to": null
+ },
+ {
+  "service": "bless-week-2",
+  "op": "remove",
+  "part": "bless-p-45",
+  "field": "*",
+  "from": {
+   "title": "Practice: The Three Names",
+   "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cGod, thank you for (name). Help them know you're near.\u201d\n\nThis week we add a step. After you pray, stay quiet for 30 more seconds and ask, \"God, what do you want me to notice about them?\" [30 seconds of silence.]",
+   "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried."
+  },
+  "to": null
+ },
+ {
+  "service": "bless-week-3",
+  "op": "remove",
+  "part": "bless-p-65",
+  "field": "*",
+  "from": {
+   "title": "Practice: The Three Names",
+   "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cJesus, be with (name) today. Show them they belong.\u201d\n\nAdd this week's step: after you pray and listen, pick one of your three names and ask God, \"How could I share a meal or a snack with them this week?\" [30 seconds of silence.]",
+   "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried."
+  },
+  "to": null
+ },
+ {
+  "service": "bless-week-4",
+  "op": "remove",
+  "part": "bless-p-89",
+  "field": "*",
+  "from": {
+   "title": "Practice: The Three Names",
+   "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cGod, you love (name). Help me see them the way you do.\u201d\n\nAdd this week's step: after you pray and listen, ask, \"God, how could I be with one of them, not just do something for them?\" [30 seconds of silence.]",
+   "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried."
+  },
+  "to": null
+ },
+ {
+  "service": "bless-week-5",
+  "op": "remove",
+  "part": "bless-p-115",
+  "field": "*",
+  "from": {
+   "title": "Practice: The Three Names",
+   "script": "Take out your BLESS card. [Pause.] These are three people God has put in your life.\n\n[30 seconds of silence.] Just hold the card and pray for each name. You don't need fancy words. Their name is a prayer. If you want words, try: \u201cJesus, you know (name)'s whole story. Show them your love.\u201d\n\nAdd this week's step: after you pray and listen, ask, \"God, open a door for me to share part of my story with one of them.\" [30 seconds of silence.]",
+   "instructions": "Have students take out their BLESS card with their three names. New students can write three names on a spare card now. Keep the room quiet and unhurried."
+  },
+  "to": null
+ },
+ {
+  "service": "bless-week-1",
+  "op": "insert",
+  "after": "bless-p-20",
+  "part": "bless-p-22b",
+  "field": "*",
+  "from": null,
+  "to": {
+   "supplies": [],
+   "leaderNotes": "",
+   "instructions": "",
+   "verse": "",
+   "focus": "",
+   "id": "bless-p-22b",
+   "title": "Next Steps",
+   "type": "script",
+   "minutes": 3,
+   "script": "1. Circle names: Take a moment to pray, then circle the names you sense God inviting you to focus on.\n2. Make a plan: Set a reminder on your phone or planner to pray for them every day.\n3. Find a partner: Share your plan with someone who can check in on you and cheer you on."
+  }
+ },
+ {
+  "service": "bless-week-2",
+  "op": "insert",
+  "before": "bless-p-46",
+  "part": "bless-p-45b",
+  "field": "*",
+  "from": null,
+  "to": {
+   "supplies": [],
+   "leaderNotes": "",
+   "instructions": "",
+   "verse": "",
+   "focus": "",
+   "id": "bless-p-45b",
+   "title": "Listening Exercises",
+   "type": "script",
+   "minutes": 3,
+   "script": "Using the FRANCS model we learned last week, let's get ready to listen well. This week, listen to others using this guide, and come ready to share what you heard next week.\n\n\u2022 They're tired: Are they physically tired, spiritually worn out, or emotionally overwhelmed?\n\u2022 A hobby or interest: Listen for what makes them happy.\n\u2022 They don't know: Are they showing a need for wisdom or guidance?\n\u2022 A problem with someone: Does that show a need for peace?\n\u2022 Something small to celebrate: Listen for a chance to encourage them.\n\u2022 A nudge from God: It could be a random idea to sit by someone, to say hi to someone you don't know well, or something else."
+  }
  }
 ]
