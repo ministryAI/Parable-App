@@ -11,7 +11,7 @@ import { forPrint, formatWhen, weeksOf } from '../../lib/series';
 import { cueSegments, listItems, looksLikeList, paragraphs, stripCues } from '../../lib/text';
 import { qrPath } from '../../lib/qr';
 import { useStore } from '../../store/StoreContext';
-import { Car, Layers, Compass, HelpCircle, ListChecks, MessageSquareQuote, Moon, Package, Pointer, Quote, Sparkles, StickyNote, Sunrise, Target, Timer, Users, Utensils } from 'lucide-react';
+import { Compass } from 'lucide-react';
 import { engagement, FAMILY_LABELS, familyCues, sectionsFor, smallGroupGuide } from '../../lib/roles';
 import { FamilyCues } from '../../types';
 import { partReady } from '../../lib/readiness';
@@ -390,13 +390,16 @@ const Divider: React.FC<{ series?: Series; uid: string; icon: React.ElementType;
   );
 };
 
-const LEGEND: [React.ElementType, string, string][] = [
-  [Target, 'Session aim', 'the one idea everything points to'],
-  [Timer, 'Time', 'approximate minutes for each part'],
-  [Pointer, 'Instructions', 'what the leader does'],
-  [MessageSquareQuote, 'Say', 'a script to read or put in your own words'],
-  [HelpCircle, 'Questions', 'to ask the group'],
-  [Layers, 'Going deeper', 'optional extras if you have time'],
+// The margin words of the lesson pages, as they print.
+const LEGEND: [string, string][] = [
+  ['4 min', 'about how long the part takes'],
+  ['Need', 'supplies for that part'],
+  ['Do', 'what you do'],
+  ['Say', 'a script to read or put in your own words'],
+  ['Ask', 'questions for the group'],
+  ['Read', 'the passage, read aloud'],
+  ['Study', 'the S.T.A.R.S. prompts'],
+  ['Lesson', 'the teaching point'],
 ];
 
 const LeaderGuide: React.FC<{ series: Series; weeks: Service[] }> = ({ series, weeks }) => (
@@ -408,14 +411,14 @@ const LeaderGuide: React.FC<{ series: Series; weeks: Service[] }> = ({ series, w
     {(series.leaderGuide || series.description) && <p className="pr-letter pr-serif">{series.leaderGuide || series.description}</p>}
     <p className="pr-label" style={{ marginTop: '18pt' }}>Inside each week</p>
     <div className="pr-roles">
-      <div><span className="pr-role-icon"><Sparkles /></span><b>Large group lesson</b><p>A session plan and overview, then the hook, teaching, and everything on stage, part by part.</p></div>
-      <div><span className="pr-role-icon"><Users /></span><b>Small group guide</b><p>One page for each small group leader: an icebreaker, discussion questions, and a prayer focus.</p></div>
-      <div><span className="pr-role-icon"><Sunrise /></span><b>Family page</b><p>Four everyday moments for parents to carry the lesson home. Copy one for each family.</p></div>
+      <div><span className="pr-role-who">You keep</span><b>Large group lesson</b><p>A session plan and overview, then the hook, teaching, and everything on stage, part by part.</p></div>
+      <div><span className="pr-role-who">Copy for each leader</span><b>Small group guide</b><p>One page for each small group leader: an icebreaker, discussion questions, and a prayer focus.</p></div>
+      <div><span className="pr-role-who">Copy for each family</span><b>Family page</b><p>Four everyday moments for parents to carry the lesson home.</p></div>
     </div>
-    <p className="pr-label" style={{ marginTop: '20pt' }}>Symbols in use</p>
+    <p className="pr-label" style={{ marginTop: '20pt' }}>The words in the margin</p>
     <div className="pr-legend">
-      {LEGEND.filter(([, name]) => name !== 'Going deeper' || weeks.some((w) => w.sections.some((sec) => sec.parts.some((pt) => pt.optional)))).map(([Icon, name, text]) => (
-        <div key={name}><span className="pr-ico"><Icon /></span><p><b>{name}</b><span>{text}</span></p></div>
+      {LEGEND.map(([word, text]) => (
+        <div key={word}>{/min$/.test(word) ? <span className="pr-p-when"><span>{word}</span></span> : <span className="pr-m-label">{word}</span>}<p>{text}</p></div>
       ))}
     </div>
     <div className="pr-avoid">
@@ -510,13 +513,10 @@ const PageHead: React.FC<{ service: Service; series?: Series; kicker: string; ti
 );
 
 // A labeled row with an icon in the left gutter, used across the lesson pages.
-const Row: React.FC<{ icon: React.ElementType; label: string; tone?: string; children: React.ReactNode }> = ({ icon: Icon, label, tone, children }) => (
+const Row: React.FC<{ label: string; tone?: string; children: React.ReactNode }> = ({ label, tone, children }) => (
   <div className={`pr-row ${tone ?? ''}`}>
-    <span className="pr-ico"><Icon /></span>
-    <div className="pr-row-body">
-      <h4>{label}</h4>
-      {children}
-    </div>
+    <p className="pr-m-label">{label}</p>
+    <div className="pr-row-body">{children}</div>
   </div>
 );
 
@@ -529,6 +529,8 @@ const Lesson: React.FC<{ service: Service; series?: Series }> = ({ service, seri
       <SessionOverview service={service} series={series} schedule={schedule} />
       <div className="pr-page pr-flow">
         {main.map((section, i) => <SectionBlock key={section.id} service={service} section={section} schedule={schedule} index={i} />)}
+        {/* Sized just before printing to fill what's left of the last page (lib/printFit.ts). */}
+        <div className="pr-fill" hidden><p className="pr-label">Notes</p></div>
       </div>
     </>
   );
@@ -562,14 +564,14 @@ const SessionPlan: React.FC<{ service: Service; series?: Series }> = ({ service,
       />
       <div className="pr-plan-grid">
         <div>
-          {service.bigIdea && <Row icon={Target} label="Session aim"><p className="pr-serif pr-aim">{service.bigIdea}</p></Row>}
+          {service.bigIdea && <Row label="Aim"><p className="pr-serif pr-aim">{service.bigIdea}</p></Row>}
           {objectives.length > 0 && (
-            <Row icon={ListChecks} label="Objectives">
+            <Row label="Objectives">
               <p className="pr-row-lead">By the end of this session, {/kid|child|preschool/i.test(service.audience) ? 'kids' : 'students'} will:</p>
               <ul className="pr-bullets">{objectives.map((o, i) => <li key={i}>{o}</li>)}</ul>
             </Row>
           )}
-          <Row icon={Package} label="What you will need">
+          <Row label="Bring">
             {supplies.length === 0 && media.length === 0 ? <p className="pr-row-lead">No supplies listed yet.</p> : (
               <>
                 {scales && <p className="pr-row-lead">How many to bring for a group of {service.classSize}:</p>}
@@ -629,7 +631,6 @@ const SessionOverview: React.FC<{ service: Service; series?: Series; schedule: R
           return (
             <tbody key={section.id} className="pr-ov-group">
               {parts.map((p, i) => {
-                const Icon = PART_TYPES[p.type].icon;
                 return (
                   <tr key={p.id} className={p.optional ? 'opt' : ''}>
                     {i === 0 && (
@@ -640,10 +641,10 @@ const SessionOverview: React.FC<{ service: Service; series?: Series; schedule: R
                     <td className="box"><span className="pr-box" /></td>
                     <td>
                       <b>{p.optional && '⊕ '}{p.title}</b>
-                      <span className="pr-ov-type"><Icon /> {p.optional ? 'Going deeper' : PART_TYPES[p.type].label}</span>
+                      <span className="pr-ov-type">{p.optional ? 'Going deeper' : PART_TYPES[p.type].label}</span>
                     </td>
                     <td className="t">{schedule[p.id] ?? '—'}</td>
-                    <td className="r"><Timer className="pr-ov-clock" /> {p.minutes} min</td>
+                    <td className="r">{p.minutes} min</td>
                     <td className="r"><span className="line" /></td>
                   </tr>
                 );
@@ -658,7 +659,7 @@ const SessionOverview: React.FC<{ service: Service; series?: Series; schedule: R
 
 const SgStep: React.FC<{ n: number; label: string; tone?: string; children: React.ReactNode }> = ({ n, label, tone, children }) => (
   <div className="pr-sg-step">
-    <span className="pr-sg-n">{n}</span>
+    <span className="pr-sg-n">{pad2(n)}</span>
     <div>
       <p className={`pr-sg-kicker ${tone ?? ''}`}>{label}</p>
       {children}
@@ -717,11 +718,11 @@ const SmallGroupPage: React.FC<{ service: Service; series?: Series }> = ({ servi
           <Blocks text={g.notes} />
         </div>
       )}
+      {/* Sized just before printing to fill what's left of the page (lib/printFit.ts). */}
+      <div className="pr-fill" hidden><p className="pr-label">Notes</p></div>
     </section>
   );
 };
-
-const FAMILY_ICONS: Record<keyof FamilyCues, React.ElementType> = { morning: Sunrise, onTheGo: Car, meal: Utensils, bedtime: Moon };
 
 const FamilyPage: React.FC<{ service: Service; series?: Series }> = ({ service, series }) => {
   const cues = familyCues(service, series);
@@ -744,10 +745,9 @@ const FamilyPage: React.FC<{ service: Service; series?: Series }> = ({ service, 
       )}
       <div className="pr-family-grid">
         {keys.map((k) => {
-          const Icon = FAMILY_ICONS[k];
           return (
             <div key={k} className={`pr-family-card ${k}`}>
-              <div className="pr-family-card-head"><span><Icon /></span><b>{FAMILY_LABELS[k].title}</b></div>
+              <div className="pr-family-card-head"><b>{FAMILY_LABELS[k].title}</b></div>
               <p className="pr-serif">{cues[k]}</p>
             </div>
           );
@@ -996,13 +996,11 @@ const PartBlock: React.FC<{ service: Service; part: Part; time?: string; lead?: 
   ].filter(Boolean);
   // Text flows to fill each page; CSS keeps headings attached to the first lines under them.
   return (
-    <>
-      {lead}
-      <article data-part={part.id} className={`pr-p ${studyQuestions ? 'pr-study' : ''} ${part.optional ? 'deeper' : ''} ${point ? 'point' : ''} ${lead ? 'first' : ''} ${part.pageBreak ? 'pr-break-after' : ''}`}>
-        {head}
-        {rows}
-      </article>
-    </>
+    <article data-part={part.id} className={`pr-p ${studyQuestions ? 'pr-study' : ''} ${part.optional ? 'deeper' : ''} ${point ? 'point' : ''} ${lead ? 'first' : ''} ${part.pageBreak ? 'pr-break-after' : ''}`}>
+      {/* A section title stays on the same page as its first part. */}
+      {lead ? <div className="pr-keep">{lead}{head}</div> : head}
+      {rows}
+    </article>
   );
 };
 

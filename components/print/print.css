@@ -217,10 +217,9 @@
 .pr-letter { font-size: 13pt; line-height: 1.6; white-space: pre-line; color: #1E293B; }
 .pr-roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10pt; }
 .pr-roles > div { border: 0.75pt solid var(--rule); border-radius: calc(12pt * var(--r)); padding: 12pt; break-inside: avoid; }
-.pr-roles b { display: block; font-family: var(--f-display); font-size: 11pt; margin: 8pt 0 3pt; }
+.pr-roles b { display: block; font-family: var(--f-display); font-size: 11pt; margin: 5pt 0 3pt; }
 .pr-roles p { font-size: 8.5pt; color: var(--muted); line-height: 1.45; }
-.pr-role-icon { width: 24pt; height: 24pt; border-radius: 50%; background: var(--c-soft); color: var(--c); display: flex; align-items: center; justify-content: center; }
-.pr-role-icon svg { width: 13pt; height: 13pt; }
+.pr-role-who { display: block; font-family: var(--f-label); font-size: 7pt; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: var(--c-raw, var(--c)); }
 
 /* ---------- Large group lesson: floated sidebar, content wraps under it ---------- */
 .pr-side-verse { background: var(--c-soft); border-left: 4pt solid var(--c); border-radius: 0 calc(10pt * var(--r)) calc(10pt * var(--r)) 0; padding: 11pt 12pt; margin-bottom: 14pt; }
@@ -267,13 +266,7 @@
 .pr-family-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; }
 .pr-family-card { border: 0.75pt solid var(--rule); border-radius: calc(14pt * var(--r)); padding: 14pt 16pt 16pt; break-inside: avoid; min-height: 2.1in; }
 .pr-family-card-head { display: flex; align-items: center; gap: 9pt; margin-bottom: 9pt; }
-.pr-family-card-head span { width: 26pt; height: 26pt; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
-.pr-family-card-head svg { width: 14pt; height: 14pt; }
 .pr-family-card-head b { font-family: var(--f-display); font-size: 12.5pt; }
-.pr-family-card.morning span { background: #FEF3C7; color: #B45309; }
-.pr-family-card.onTheGo span { background: #DBEAFE; color: #1D4ED8; }
-.pr-family-card.meal span { background: #FFE4E6; color: #BE123C; }
-.pr-family-card.bedtime span { background: var(--c-soft); color: var(--c); }
 .pr-family-card .pr-serif { font-size: 11.5pt; line-height: 1.5; color: #1E293B; }
 
 /* ---------- Condensed display type ---------- */
@@ -281,13 +274,10 @@
 .pr-divider h2 { font-size: 76pt; font-weight: 600; text-transform: uppercase; line-height: 0.9; }
 
 /* ---------- Icon rows ---------- */
-.pr-row { display: grid; grid-template-columns: 22pt 1fr; gap: 8pt; margin: 0 0 11pt; }
-.pr-ico { width: 18pt; height: 18pt; border-radius: 50%; background: var(--c-soft); color: var(--c); display: flex; align-items: center; justify-content: center; margin-top: 1pt; }
-.pr-ico svg { width: 10pt; height: 10pt; stroke-width: 2.2; }
+.pr-row { display: grid; grid-template-columns: 0.82in 1fr; gap: 6pt; margin: 0 0 11pt; }
+.pr-row > .pr-m-label { position: static; }
 .pr-row-body h4 { font-family: var(--f-display); font-size: 10.5pt; font-weight: 800; margin: 2pt 0 4pt; }
-.pr-row.inclusion .pr-ico { background: #D1FAE5; color: #047857; }
 .pr-row.inclusion h4 { color: #047857; }
-.pr-row.note .pr-ico { background: #FEF3C7; color: #B45309; }
 .pr-row.note h4 { color: #B45309; }
 .pr-row-lead { color: var(--muted); margin-bottom: 4pt !important; }
 .pr-aim { font-size: 15pt; line-height: 1.4; }
@@ -313,10 +303,8 @@
 .pr-ov b { font-weight: 700; color: var(--c-deep); }
 .pr-ov tr.opt b { font-weight: 600; font-style: italic; color: var(--muted); }
 .pr-ov-type { display: flex; align-items: center; gap: 3pt; font-size: 7.5pt; color: var(--faint); margin-top: 1pt; }
-.pr-ov-type svg { width: 8pt; height: 8pt; }
 .pr-ov td.t { color: var(--muted); font-variant-numeric: tabular-nums; width: 0.75in; }
 .pr-ov td.r { width: 0.9in; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.pr-ov-clock { display: inline-block; width: 8pt; height: 8pt; color: var(--c); vertical-align: -1pt; margin-right: 2pt; }
 .pr-ov .line { display: inline-block; width: 0.7in; border-bottom: 0.75pt solid var(--faint); height: 10pt; }
 .pr-ov-foot { font-size: 8pt; color: var(--muted); margin-top: 10pt !important; }
 
@@ -326,10 +314,12 @@
 .pr-sec { margin-top: 0; }
 .pr-sec-head { border-bottom: var(--head-rule-w, 1.5pt) solid var(--head-rule, var(--ink)); padding-bottom: 8pt; margin-bottom: 6pt; break-after: avoid; }
 .pr-sec-head .pr-eyebrow { margin-bottom: 3pt !important; }
+.pr-keep { break-inside: avoid; break-after: avoid; }
+.pr-keep + * { break-before: avoid; }
 .pr-sec-head h2 { font-size: 26pt; font-weight: 800; color: var(--ink); line-height: 1.05; letter-spacing: -0.02em; }
 .pr-p { padding: 12pt 0 4pt; border-top: 0.5pt solid var(--rule); }
 /* Each main section (Opening, Scripture, Teaching…) starts its own page. */
-.pr-flow > .pr-sec + .pr-sec { break-before: page; }
+.pr-flow > .pr-sec + .pr-sec { margin-top: 22pt; }
 .pr-p.first { border-top: 0; }
 .pr-p.deeper { background: var(--c-soft); border: 0; border-radius: calc(10pt * var(--r)); padding: 12pt 12pt 4pt 12pt; margin: 8pt 0 10pt; }
 /* Block layout with labels positioned in the margin, so the browser can keep a heading with the lines after it. */
@@ -375,7 +365,8 @@
 .pr-roles, .pr-legend { break-inside: avoid; }
 .pr-label { break-after: avoid; }
 .pr-legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt 18pt; }
-.pr-legend > div { display: flex; gap: 8pt; align-items: center; font-size: 8.5pt; color: var(--muted); }
+.pr-legend > div { display: grid; grid-template-columns: 0.62in 1fr; gap: 6pt; align-items: baseline; font-size: 8.5pt; color: var(--muted); }
+.pr-legend > div > .pr-m-label, .pr-legend > div > .pr-p-when { position: static; padding-top: 0; width: auto; }
 .pr-legend b { color: var(--ink); }
 .pr-row-body h4 { break-after: avoid; }
 .pr-row-body h4 + * { break-before: avoid; }
@@ -392,7 +383,6 @@
 .pr-preview > .pr-divider { padding: 0.9in 0.85in; height: 11in; }
 .pr-preview > .pr-custom { padding: 0; }
 /* Where the printer starts a new page inside the lesson, draw a page seam. */
-.pr-preview .pr-flow > .pr-sec + .pr-sec { margin: 0.7in -0.65in 0; padding: 0.6in 0.65in 0; border-top: 20px solid #E9EDF3; }
 .pr-preview [data-part] { cursor: pointer; border-radius: 6px; transition: background 0.15s; }
 .pr-preview [data-part]:hover { background: rgba(99, 102, 241, 0.06); }
 @media print { .pv-outer { display: none; } }
@@ -486,8 +476,8 @@
 .pr-preview > .pr-blank::after { content: 'Blank page'; font: 600 9pt var(--f-ui); letter-spacing: 0.14em; text-transform: uppercase; color: #CBD5E1; }
 
 /* ---------- Small group guide: numbered steps a leader follows top to bottom ---------- */
-.pr-sg-step { display: grid; grid-template-columns: 24pt 1fr; gap: 12pt; margin-bottom: 18pt; break-inside: avoid; }
-.pr-sg-n { width: 22pt; height: 22pt; border-radius: 50%; background: var(--c-raw); color: white; font: 800 11pt/22pt var(--f-display); text-align: center; }
+.pr-sg-step { display: grid; grid-template-columns: 30pt 1fr; gap: 8pt; margin-bottom: 18pt; break-inside: avoid; }
+.pr-sg-n { color: var(--c-raw, var(--c)); font: 700 20pt/1 var(--f-display); }
 .pr-sg-step .pr-sg-kicker { margin: 3pt 0 6pt !important; }
 .pr-sg-open-q { font-size: var(--fs-lead, 12.5pt); line-height: 1.4; }
 .pr-sg-talk { border: 1.25pt solid var(--c-raw); border-radius: calc(10pt * var(--r)); overflow: hidden; }
@@ -557,5 +547,13 @@
 .pr-family-strip .pr-family-label { color: var(--c) !important; margin-bottom: 4pt !important; }
 
 /* A S.T.A.R.S. study (the prompts with its questions) starts a new page and never splits. */
-.pr-p.pr-study { break-before: page; break-inside: avoid; }
-.pr-preview .pr-p.pr-study { margin: 0.7in -0.65in 0; padding: 0.6in 0.65in 4pt; border-top: 20px solid #E9EDF3; }
+.pr-p.pr-study { break-inside: avoid; }
+
+/* Notes lines on the rest of a lesson's last page (height set in lib/printFit.ts). */
+.pr-fill { margin-top: 18pt; break-inside: avoid; overflow: hidden; border-top: 1.5pt solid var(--ink);
+  background: repeating-linear-gradient(to bottom, transparent 0, transparent calc(22pt - 0.6pt), var(--rule) calc(22pt - 0.6pt), var(--rule) 22pt);
+  background-position: 0 20pt; background-repeat: repeat-y; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.pr-fill .pr-label { padding-top: 5pt; margin: 0; break-after: auto; }
+.pr-fill[hidden] { display: none; }
+/* While measured as columns: "avoid-column" only matters for two-column readings, not between pages. */
+.pr-as-pages .pr-reading:not(.cols) p { break-inside: auto; }
